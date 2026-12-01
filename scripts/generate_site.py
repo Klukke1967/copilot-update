@@ -271,8 +271,15 @@ def main():
         existing_items_map[item["id"]] = item
 
     merged_items = list(existing_items_map.values())
-    merged_items.sort(key=lambda x: x["published_at"], reverse=True)
-    all_items = merged_items[:200]
+    # Keep explicitly curated sources visible even when the newest 200-item
+    # window is dominated by high-volume feeds.
+    keep_sources = {s.get("name") for s in sources if s.get("keep_in_feed")}
+    pinned_items = [item for item in merged_items if item.get("source") in keep_sources]
+    regular_items = [item for item in merged_items if item.get("source") not in keep_sources]
+    regular_items.sort(key=lambda x: x["published_at"], reverse=True)
+    pinned_items.sort(key=lambda x: x["published_at"], reverse=True)
+    all_items = (pinned_items + regular_items[:max(0, 200 - len(pinned_items))])
+    all_items.sort(key=lambda x: x["published_at"], reverse=True)
 
     # Hent eller opret resumé-cache
     cache = {}

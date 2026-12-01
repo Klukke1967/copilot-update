@@ -55,6 +55,13 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsYYpxfrYrZaKwFPGM7shtQ"
     },
     {
+      "name": "Artur Bagrancev (Microsoft Copilot & Agents)",
+      "category": "copilot",
+      "type": "article",
+      "feedUrl": "https://bagrancev.com/rss.xml",
+      "keep_in_feed": true
+    },
+    {
       "name": "Anthropic News (Claude)",
       "category": "claude",
       "type": "article",
