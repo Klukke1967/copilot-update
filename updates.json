@@ -1,5 +1,134 @@
 [
   {
+    "id": "chatgpt_c7272816",
+    "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
+    "link": "https://www.youtube.com/shorts/45YGVZc8Rp4",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-02T01:22:32Z",
+    "display_date": "2. dec. 2026",
+    "summary": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+    "thumbnail": "https://img.youtube.com/vi/45YGVZc8Rp4/hqdefault.jpg",
+    "tldr_da": "Videodemonstration fra OpenAI med fokus på nye modelfunktioner og problemløsning med ChatGPT."
+  },
+  {
+    "id": "chatgpt_23d004fb",
+    "title": "Codex Cloud Updates",
+    "link": "https://www.youtube.com/watch?v=LmvFi7__9fc",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-01T20:29:07Z",
+    "display_date": "1. dec. 2026",
+    "summary": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in t...",
+    "thumbnail": "https://img.youtube.com/vi/LmvFi7__9fc/hqdefault.jpg",
+    "tldr_da": "Codex Cloud tilbyder nu en browser og desktop for at bygge, teste funktioner og reproducere fejl. Prøv app'en via en privat forhåndsvisningslink eller ved at tilslutte dig over SSH."
+  },
+  {
+    "id": "copilot_88ef6a5e",
+    "title": "Copilot Skills 101: What They Are and How to Build Your First One",
+    "link": "https://www.youtube.com/watch?v=pju4SgxVfSA",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Daniel Anderson (Copilot & M365)",
+    "type": "youtube",
+    "published_at": "2026-12-01T20:05:31Z",
+    "display_date": "1. dec. 2026",
+    "summary": "Copilot gives you a different result every time you ask it to do the same job. A skill fixes that. In this beginner guide I show you what a Copilot skill is, when a job deserves on...",
+    "thumbnail": "https://img.youtube.com/vi/pju4SgxVfSA/hqdefault.jpg",
+    "tldr_da": "I denne guide for begynderne beskrives, hvad en Copilot skill er og hvordan man opretter den første egen skill for at få konsekvente resultater fra Copilot."
+  },
+  {
+    "id": "chatgpt_581b41d5",
+    "title": "Inside Quadrillion’s “research lab in a box”",
+    "link": "https://www.youtube.com/watch?v=rpBDJkxxut8",
+    "category": "chatgpt",
+    "tags": [
+      "developer",
+      "research"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-01T19:14:44Z",
+    "display_date": "1. dec. 2026",
+    "summary": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experi...",
+    "thumbnail": "https://img.youtube.com/vi/rpBDJkxxut8/hqdefault.jpg",
+    "tldr_da": "Quadrillion's CEO E Chi præsenterer på YouTube, hvordan firmaets forskningsagenters eksperimenter, der har varet over en måned, har ledt til nye indsigter til sidste øjeblik ved brug af OpenAI modeller."
+  },
+  {
+    "id": "chatgpt_c93dd98f",
+    "title": "Hello from AWS re:Invent 👋",
+    "link": "https://www.youtube.com/shorts/rO0NibB0lS4",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-01T18:33:32Z",
+    "display_date": "1. dec. 2026",
+    "summary": "A little of what we’ve been up to at AWS re:Invent. Come see us at booth #1012. https://openai.com/events/aws-reinvent/",
+    "thumbnail": "https://img.youtube.com/vi/rO0NibB0lS4/hqdefault.jpg",
+    "tldr_da": "AWS re:Invent highlights fra OpenAI. Besøg stand #1012 for at se mere."
+  },
+  {
+    "id": "chatgpt_4be31ed5",
+    "title": "Cooking with Codex: Ep. 2",
+    "link": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-01T18:24:18Z",
+    "display_date": "1. dec. 2026",
+    "summary": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covere...",
+    "thumbnail": "https://img.youtube.com/vi/JlOGuapN_5k/hqdefault.jpg",
+    "tldr_da": "I denne episode hjælper Astra med at bygge en grilled cheese simulerer, der tillader dig at strække den smeltede ost, mens den virkelige sandwich stoves."
+  },
+  {
+    "id": "chatgpt_a9a14baf",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-01T15:30:00Z",
+    "display_date": "1. dec. 2026",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "thumbnail": "",
+    "tldr_da": "Officiel opdatering fra OpenAI om modeludvikling, systemopgraderinger og AI-agenter."
+  },
+  {
+    "id": "copilot_75ca06fc",
+    "title": "How to Make an Interactive PowerPoint Slide with Copilot",
+    "link": "https://www.youtube.com/shorts/3miyHzGWZSo",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-01T11:00:36Z",
+    "display_date": "1. dec. 2026",
+    "summary": "🔥 Get this prompt + the 10 Copilot prompts I actually use (free PDF) ➡️ https://davidpba.myflodesk.com/100-prompts 📽️ Watch Full Tutorial ➡️ https://www.youtube.com/watch?v=D8Iw8N7...",
+    "thumbnail": "https://img.youtube.com/vi/3miyHzGWZSo/hqdefault.jpg",
+    "tldr_da": "David Fortin viser, hvordan man med Copilot skaber interaktive PowerPoint-slides og tilbyder en PDF med 10 Copilot-prompter samt en fuld længde tutorialelse på YouTube."
+  },
+  {
     "id": "claude_cfc69153",
     "title": "Quit Claude (chat).",
     "link": "https://ruben.substack.com/p/quit-claude-chat",
@@ -3074,138 +3203,6 @@
     "summary": "For AGI to benefit all of humanity, it should help people with the everyday tasks that matter most to them. So we built LifeVal, a new benchmark shaped by feedback from thousands o...",
     "thumbnail": "https://img.youtube.com/vi/hJOwOkLHRN0/hqdefault.jpg",
     "tldr_da": "LifeVal er en ny benchmark fra OpenAI, der mæler AGIs fremskridt med at hjælpe med dagligdagens vigtige opgaver, baseret på feedback fra tusindvis af mennesker."
-  },
-  {
-    "id": "copilot_3efbcbde",
-    "title": "SharePoint Lists Just Got a Massive Upgrade (HTML Views)",
-    "link": "https://www.youtube.com/watch?v=jON8ySl5D9w",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-06T18:39:20Z",
-    "display_date": "6. nov. 2026",
-    "summary": "Full write-up: https://www.danielanderson.io/articles/sharepoint-html-list-views/ Your SharePoint lists and libraries can now have HTML views. Describe who the view is for and what...",
-    "thumbnail": "https://img.youtube.com/vi/jON8ySl5D9w/hqdefault.jpg",
-    "tldr_da": "SharePoint-lister og -biblioteker får nu HTML-vyer, hvilket gør det muligt at tilpasse visning og interaktion med data på en ny måde."
-  },
-  {
-    "id": "copilot_4d8155c8",
-    "title": "The Sledgehammer Approach to AI",
-    "link": "https://www.youtube.com/watch?v=p5oAveNRm5g",
-    "category": "copilot",
-    "tags": [
-      "leadership",
-      "developer"
-    ],
-    "source": "Steve Corey (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-06T14:08:17Z",
-    "display_date": "6. nov. 2026",
-    "summary": "Microsoft is introducing more role-specific Copilot experiences, including a sales development agent designed to support outreach and prospect management. That potential comes with...",
-    "thumbnail": "https://img.youtube.com/vi/p5oAveNRm5g/hqdefault.jpg",
-    "tldr_da": "Microsoft indfører rolle-spesifikke Copilot-erfaringer, herunder en salgsudviklerassistent til at understøtte kontakt med kunder og ledelse af potentielle kunder."
-  },
-  {
-    "id": "chatgpt_4650983e",
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "link": "https://openai.com/index/partnering-with-hacktron",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer",
-      "research"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-06T07:00:00Z",
-    "display_date": "6. nov. 2026",
-    "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-    "thumbnail": "",
-    "tldr_da": "OpenAI samarbejder med Hacktron for at identificere svagheder, teste forbindelser til tredjeparts-services og styrke forsvar med fremtidig AI."
-  },
-  {
-    "id": "claude_900ae6d8",
-    "title": "Money.",
-    "link": "https://ruben.substack.com/p/cfo",
-    "category": "claude",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Ruben Hassid - How to AI",
-    "type": "article",
-    "published_at": "2026-11-06T02:55:29Z",
-    "display_date": "6. nov. 2026",
-    "summary": "I gave Claude my bank accounts. He saved me $10,200.",
-    "thumbnail": "",
-    "tldr_da": "Ruben Hassid deler i sin artikel, hvordan AI-systemet Claude hjalppede ham til at spare 10.200 dollar, da han gav det adgang til hans bankkonti."
-  },
-  {
-    "id": "claude_fbe31174",
-    "title": "Teaching AI to build scientific models",
-    "link": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-    "category": "claude",
-    "tags": [
-      "research"
-    ],
-    "source": "Anthropic Research (Claude)",
-    "type": "article",
-    "published_at": "2026-11-05T23:00:00Z",
-    "display_date": "5. nov. 2026",
-    "summary": "In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.",
-    "thumbnail": "",
-    "tldr_da": "I denne gæstebloggentry diskuterer Jakob Macke, Daniel Gedon og Stefan Wahl, hvordan AI begynder at revolutionere den videnskabelige modellering, fra opbygning til fortolkning."
-  },
-  {
-    "id": "claude_90b9a347",
-    "title": "The components of agent memory",
-    "link": "https://www.anthropic.com/research/components-of-agent-memory",
-    "category": "claude",
-    "tags": [
-      "developer"
-    ],
-    "source": "Anthropic Research (Claude)",
-    "type": "article",
-    "published_at": "2026-11-05T23:00:00Z",
-    "display_date": "5. nov. 2026",
-    "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
-    "thumbnail": "",
-    "tldr_da": "Claude bruger en teknik kaldet \"drømme\" til at organisere sin erindring og rette fejl, hvilket er vigtigt for at lære af erfaringer."
-  },
-  {
-    "id": "chatgpt_d1cb0529",
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "category": "chatgpt",
-    "tags": [
-      "developer",
-      "research"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-05T23:00:00Z",
-    "display_date": "5. nov. 2026",
-    "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-    "thumbnail": "",
-    "tldr_da": "OpenAI lancerer BioBasicsBench, en 100-opslags benchmark der måler AI-agenteres evne til at forstå ren eksperimentel data og håndtere dagligdagshåndtering i laboratorier."
-  },
-  {
-    "id": "copilot_9ad97340",
-    "title": "How to Filter Lists, Add Comments, and Mention People",
-    "link": "https://www.youtube.com/shorts/hBTpjbFPW3M",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Laura Rogers (Copilot & SharePoint)",
-    "type": "youtube",
-    "published_at": "2026-11-05T19:35:28Z",
-    "display_date": "5. nov. 2026",
-    "summary": "How to Filter Lists, Add Comments, and Mention People Stop digging through data in Microsoft SharePoint Lists. Use these simple filter and comment hacks to organize your workflow a...",
-    "thumbnail": "https://img.youtube.com/vi/hBTpjbFPW3M/hqdefault.jpg",
-    "tldr_da": "Laura Rogers fra Copilot & SharePoint deler tips om, hvordan man filtrerer lister og tilføjer kommentarer i Microsoft SharePoint for at organisere arbejdsprocesser effektivt."
   },
   {
     "id": "copilot_4bbbd0bc",

@@ -76,7 +76,8 @@ LOCAL_CURATED_SKILLS = [
     ("powerpoint", "M365 & Samarbejde", "PowerPoint Presentation Deck Builder", Path.home() / ".hermes/skills/.archive/powerpoint/SKILL.md"),
     ("notion", "Produktivitet", "Notion Workspace & Command Center Automation", Path.home() / ".hermes/skills/.archive/notion/SKILL.md"),
     ("hermes-agent-skill-authoring", "Agent Governance", "SKILL.md Authoring Standards & Architecture", Path.home() / ".hermes/skills/.archive/hermes-agent-skill-authoring/SKILL.md"),
-    ("one-three-one-rule", "Ledelse & Planlægning", "1-3-1 Decision Briefs: 1 Problem, 3 Options, 1 Pick", Path.home() / ".hermes/skills/communication/one-three-one-rule/SKILL.md")
+    ("one-three-one-rule", "Ledelse & Planlægning", "1-3-1 Decision Briefs: 1 Problem, 3 Options, 1 Pick", Path.home() / ".hermes/skills/communication/one-three-one-rule/SKILL.md"),
+    ("nine-level-prompting-ladder", "Prompt Engineering", "Nine-Level Prompting Ladder", ROOT / "skills/nine-level-prompting-ladder/SKILL.md")
 ]
 
 def main():
