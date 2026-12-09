@@ -495,6 +495,42 @@ OPERATOR_FRAMEWORK_PROMPTS = [
         "source": "Matt Village / LinkedIn",
         "description": "Sammenligner to kontrakt- eller forslagsversioner og finder ændringer i betydning med potentielle risici.",
         "prompt": "Sammenlign version A og version B af dette dokument: [INDSÆT VERSION A] [INDSÆT VERSION B]. Lav en komplet tabel over ændringer i betydning, ikke kun ordændringer. Angiv afsnit, gammel formulering, ny formulering, praktisk konsekvens og om ændringen kan skabe juridisk, økonomisk eller omdømmemæssig risiko. Markér punkter, der kræver faglig eller juridisk gennemgang; giv ikke juridisk rådgivning."
+    },
+    {
+        "title": "Outline-First rapportudkast i Word",
+        "department": "Ledelse & Projektledelse",
+        "task_type": "Create",
+        "tool": "AI Model Agnostisk (Claude / Copilot / ChatGPT)",
+        "source": "Jonathan Parsons / LinkedIn",
+        "description": "Bygger og validerer en detaljeret disposition med overskrifter og nøglebudskaber, før den fulde rapporttekst genereres.",
+        "prompt": "Opret en detaljeret rapport-disposition for [EMNE / PROJEKT]. Målgruppe: [MÅLGRUPPE / LEDELSE]. Formål: [FORMÅL]. Foreslå sektioner med H2/H3-overskrifter, 2-3 kernepunkter pr. afsnit og angivelse af hvilke datakilder [INDSÆT DOKUMENTER / MAILS] der understøtter hver sektion. Generér IKKE den fulde tekst endnu. Afvent min godkendelse af dispositionen, før vi udarbejder selve rapporten."
+    },
+    {
+        "title": "Rå noter til struktureret executive report",
+        "department": "Marketing & Kommunikation",
+        "task_type": "Create",
+        "tool": "AI Model Agnostisk (Claude / Copilot / ChatGPT)",
+        "source": "Jonathan Parsons / LinkedIn",
+        "description": "Transformer ustrukturerede stikord, mødereferater og idéer til en professionelt formateret rapport.",
+        "prompt": "Tag udgangspunkt i mine rå noter og stikord: [INDSÆT NOTER]. Omdan dem til en struktureret, sammenhængende rapport opdelt i: 1) Executive Summary (maks 5 linjer), 2) Nuværende situation & udfordringer, 3) Foreslåede tiltag & prioritering, 4) Tidsplan & afhængigheder. Skriv i et præcist, professionelt forretningssprog og fjern fyldord. Opfind ingen fakta eller tal; marker ukendte forhold med [AFKLAR]."
+    },
+    {
+        "title": "Dokument-audit: Opgave-, deadline- og ejermatrix",
+        "department": "M365 & Samarbejde",
+        "task_type": "Find",
+        "tool": "AI Model Agnostisk (Claude / Copilot / ChatGPT)",
+        "source": "Jonathan Parsons / LinkedIn",
+        "description": "Gennemsøger et langt eller uoverskueligt dokument for alle skjulte handlinger, deadlines og tildelte ansvarsområder.",
+        "prompt": "Gennemgå [DOKUMENT / FIL] minutiøst for alle opgaver, leverancer og forpligtelser. Opstil resultatet i en struktureret tabel med kolonnerne: Opgavebeskrivelse, Ansvarlig (person/team), Deadline, Afhængigheder og Dokumenthenvisning (afsnit/side). Hvis en opgave mangler en ejer eller deadline, angiv [IKKE ANGIVET - SKAL TILDELLES]. Gæt aldrig på deadlines."
+    },
+    {
+        "title": "Kvalitets-, tone- og terminologitjek før ledelsesreview",
+        "department": "Ledelse & Projektledelse",
+        "task_type": "Analyze",
+        "tool": "AI Model Agnostisk (Claude / Copilot / ChatGPT)",
+        "source": "Jonathan Parsons / LinkedIn",
+        "description": "Gennemgår dokumentet for uklarheder, uhensigtsmæssig tone og inkonsistent terminologi før overlevering til ledelsen.",
+        "prompt": "Gennemgå vedhæftede dokumentudkast [DOKUMENT] med kritiske øjne som senior rådgiver for [LEDER / BESTYRELSE]. Analyser dokumentet for: 1) Tone & skarphed (er budskabet direkte og værdiskabende?), 2) Inkonsistent fagterminologi eller forkortelser, 3) Svagt underbyggede påstande, 4) Tekstafsnit der kan strammes med 30%. Præsenter dine observationer som en prioriteret tjekliste med konkrete tekstforslag før og efter."
     }
 ]
 

@@ -1,5 +1,1030 @@
 [
   {
+    "id": "copilot_f9c70816",
+    "title": "Copilot i Word: 8 praktiske arbejdsmønstre mod blank-side-syndromet",
+    "link": "https://www.linkedin.com/posts/jonathan-parsons-marketing_most-people-still-use-word-like-its-2015-share-7534341298498240513-Da5f/",
+    "category": "copilot",
+    "tags": [
+      "m365",
+      "leadership",
+      "marketing"
+    ],
+    "source": "Jonathan Parsons / LinkedIn",
+    "type": "article",
+    "published_at": "2026-12-09T18:00:00Z",
+    "display_date": "9. dec. 2026",
+    "summary": "Jonathan Parsons opstiller 8 konkrete måder at udnytte Microsoft 365 Copilot i Word på, så rapporter ikke skrives fra bunden kl. 21 om aftenen: 1) Transformér rå noter til struktureret rapport, 2) Opsummer lange filer til 10 hovedpunkter, 3) Chat med dokumentet for hurtig afklaring, 4) Udtræk deadlines, ejere og opgaver i en klar matrix, 5) Omstrukturer svage dokumenter med overskriftsniveauer, 6) Outline-first fremgangsmåde (godkend disposition før udarbejdelse), 7) Multi-fil reference for at undgå generiske svar, og 8) Kvalitets- og tonekontrol før ledelsesreview. Opslaget understreger, at AI ikke erstatter dømmekraft, men eliminerer de kedelige 40% af skrivearbejdet.",
+    "thumbnail": "",
+    "tldr_da": "Praktisk køreplan fra Jonathan Parsons til Copilot i Word: Udnyt 'outline-first' metoden, multi-fil kontekst og automatisk opgaveudtræk til at spare timer på rapportskrivning."
+  },
+  {
+    "id": "chatgpt_f492d794",
+    "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
+    "link": "https://www.youtube.com/shorts/Inf8K0wTALQ",
+    "category": "chatgpt",
+    "tags": [
+      "m365",
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-09T17:14:05Z",
+    "display_date": "9. dec. 2026",
+    "summary": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents like Codex to build an...",
+    "thumbnail": "https://img.youtube.com/vi/Inf8K0wTALQ/hqdefault.jpg",
+    "tldr_da": "Netlify's stiftende medlem og formand, Matt Biilmann, mener, at enhver, der er komfortabel med at bruge en ark, kan potentielt bygge webapplikationer ved at bruge kodningssager som Codex."
+  },
+  {
+    "id": "chatgpt_09aacf24",
+    "title": "How coding agents like Codex are expanding Netlify’s audience",
+    "link": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-09T17:10:59Z",
+    "display_date": "9. dec. 2026",
+    "summary": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’...",
+    "thumbnail": "https://img.youtube.com/vi/q3b7xJ_6svY/hqdefault.jpg",
+    "tldr_da": "På grund af kodningsagenter som Codex oplever Netlify en stigende brugstie med gennemsnitligt 95.000 nye brugere om dagen, da det hjælper folk med at publishere og forbedre apps på webben."
+  },
+  {
+    "id": "chatgpt_0eb598ac",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-09T17:00:00Z",
+    "display_date": "9. dec. 2026",
+    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "thumbnail": "",
+    "tldr_da": "OpenAI og Moonshot har samarbejdet om at styrke ChatGPT-saftegn med indemeldingsvarner og midlertidige kontoafbrydelser for at forebygge voldrelateret skade."
+  },
+  {
+    "id": "copilot_d51c2722",
+    "title": "Microsoft AI Agents: Public Preview Arrives in December #shorts",
+    "link": "https://www.youtube.com/shorts/scriAcR9t3g",
+    "category": "copilot",
+    "tags": [
+      "leadership",
+      "developer"
+    ],
+    "source": "Steve Corey (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-09T16:54:31Z",
+    "display_date": "9. dec. 2026",
+    "summary": "An agent kept asking its creator whether it should respond to every message. The team is refining these quirks to make agents more useful without constant micromanagement. 🔗 Watch...",
+    "thumbnail": "https://img.youtube.com/vi/scriAcR9t3g/hqdefault.jpg",
+    "tldr_da": "Microsoft lancerer en offentlig forhåndsvisning af deres AI-agenter i december, hvor de fokuserer på at forbedre agenternes anvendelighed gennem at justere deres adfærd for at mindske brugerenes mikrostyring."
+  },
+  {
+    "id": "chatgpt_329092bf",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "category": "chatgpt",
+    "tags": [
+      "developer",
+      "research"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-09T15:00:00Z",
+    "display_date": "9. dec. 2026",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "thumbnail": "",
+    "tldr_da": "Officiel opdatering fra OpenAI om modeludvikling, systemopgraderinger og AI-agenter."
+  },
+  {
+    "id": "copilot_6bafa4ca",
+    "title": "Best 3 Copilot Prompts for Your Inbox in 2026",
+    "link": "https://www.youtube.com/shorts/68O8EZMioJ8",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-09T11:00:18Z",
+    "display_date": "9. dec. 2026",
+    "summary": "🔥 Get these 3 prompts + 7 more I actually use (free PDF) ➡️ https://davidpba.myflodesk.com/100-prompts 📽️ Watch Full Tutorial ➡️ https://www.youtube.com/watch?v=D-DvmrPb324 🎓 Copil...",
+    "thumbnail": "https://img.youtube.com/vi/68O8EZMioJ8/hqdefault.jpg",
+    "tldr_da": "David Fortin deler 10 nyttefulde Copilot-prompter, herunder de bedste tre for e-post, samt en fuld tutorial på YouTube."
+  },
+  {
+    "id": "copilot_85747497",
+    "title": "Give Your Copilot Studio Agent 2,000+ Apps with One MCP Connection (Composio)",
+    "link": "https://www.youtube.com/watch?v=sxMc1qaADPg",
+    "category": "copilot",
+    "tags": [
+      "leadership",
+      "developer"
+    ],
+    "source": "Daniel Anderson (Copilot & M365)",
+    "type": "youtube",
+    "published_at": "2026-12-09T09:11:59Z",
+    "display_date": "9. dec. 2026",
+    "summary": "Full write-up: https://www.danielanderson.io/articles/copilot-studio-composio-mcp/ It'd be naive to think your whole business lives in Microsoft 365. Your deals are in HubSpot, you...",
+    "thumbnail": "https://img.youtube.com/vi/sxMc1qaADPg/hqdefault.jpg",
+    "tldr_da": "Daniel Anderson beskæftiger sig med, hvordan man via Composio kobler Copilot Studio til over 2.000 apps gennem en MCP-forbindelse, uden at man tvang til at have alt i Microsoft 365."
+  },
+  {
+    "id": "claude_97d01068",
+    "title": "6 projects anyone can make with Claude Code",
+    "link": "https://ruben.substack.com/p/6-projects-anyone-can-make-with-claude",
+    "category": "claude",
+    "tags": [
+      "developer"
+    ],
+    "source": "Ruben Hassid - How to AI",
+    "type": "article",
+    "published_at": "2026-12-09T08:06:21Z",
+    "display_date": "9. dec. 2026",
+    "summary": "The free recipes with download links & the exact prompts (without any coding)",
+    "thumbnail": "",
+    "tldr_da": "Ruben Hassid præsenterer i sin artikel 6 gratis projekter, der kan laves med Claude Code, inkludering af download-links og præcise prompts uden noget kodning."
+  },
+  {
+    "id": "chatgpt_9194c86a",
+    "title": "How much water and electricity does AI use?",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "category": "chatgpt",
+    "tags": [
+      "developer",
+      "research"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-09T08:00:00Z",
+    "display_date": "9. dec. 2026",
+    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "thumbnail": "",
+    "tldr_da": "Officiel opdatering fra OpenAI om modeludvikling, systemopgraderinger og AI-agenter."
+  },
+  {
+    "id": "claude_cc37b820",
+    "title": "The political economy of multi-agent governance",
+    "link": "https://www.anthropic.com/research/multi-agent-governance",
+    "category": "claude",
+    "tags": [
+      "leadership",
+      "developer"
+    ],
+    "source": "Anthropic Research (Claude)",
+    "type": "article",
+    "published_at": "2026-12-08T23:00:00Z",
+    "display_date": "8. dec. 2026",
+    "summary": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+    "thumbnail": "",
+    "tldr_da": "Artiklen diskuterer, hvordan kendte problemer i politisk økonomi sammenkædes med udfordringer, der opstår, når store grupper af AI-agenter samarbejder."
+  },
+  {
+    "id": "chatgpt_6c04df43",
+    "title": "Now available: ChatGPT for Real Estate",
+    "link": "https://www.youtube.com/watch?v=5dsbNngehvs",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-08T22:25:27Z",
+    "display_date": "8. dec. 2026",
+    "summary": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follo...",
+    "thumbnail": "https://img.youtube.com/vi/5dsbNngehvs/hqdefault.jpg",
+    "tldr_da": "ChatGPT til boligmarkedet er nu tilgængeligt. Det nye agentværktøj og partnerskabsfunktioner kan bruges til at oprette personlige hjemmesøgesider og udforme køberfollow-up."
+  },
+  {
+    "id": "copilot_fdfcd561",
+    "title": "Master 80% of Microsoft 365 Copilot in 20 Minutes",
+    "link": "https://www.youtube.com/watch?v=XdFCX_i040E",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-08T19:15:09Z",
+    "display_date": "8. dec. 2026",
+    "summary": "🔥Join 6,000+ Busy professionals learning Microsoft Copilot➡️https://learncopilot.ai/masterclass Train your whole team on the Microsoft Copilot Topic? 🟩https://teamtraining.learncop...",
+    "thumbnail": "https://img.youtube.com/vi/XdFCX_i040E/hqdefault.jpg",
+    "tldr_da": "David Fortin tilbyder en 20-minutters guide til at mastere 80% af Microsoft 365 Copilot, og har allerede opnået medievia med over 6.000 professionelle deltagere. videoer og teamtræning er tilgængelige på https://learncopilot.ai/masterclass."
+  },
+  {
+    "id": "chatgpt_98f1f9b2",
+    "title": "How Sierra used Codex to test 100+ pull requests",
+    "link": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+    "category": "chatgpt",
+    "tags": [
+      "leadership",
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-08T17:38:59Z",
+    "display_date": "8. dec. 2026",
+    "summary": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him a...",
+    "thumbnail": "https://img.youtube.com/vi/xs5EmF0Wg_g/hqdefault.jpg",
+    "tldr_da": "Sierra-engineer Allen Chen genopbyggede rollebaserede adgangskontrolfor Pinecone, Sierras interne AI-platform, i to dage med Codex, og anslår at arbejdet ville have taget langt længere uden det."
+  },
+  {
+    "id": "chatgpt_208d3039",
+    "title": "How Sierra built role-based access control in 2 days with Codex",
+    "link": "https://www.youtube.com/shorts/jMTZpXBFiaw",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-08T17:37:36Z",
+    "display_date": "8. dec. 2026",
+    "summary": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul...",
+    "thumbnail": "https://img.youtube.com/vi/jMTZpXBFiaw/hqdefault.jpg",
+    "tldr_da": "Allen Chen brugte Codex agenter til at opbygge roller baseret adgangskontrol for Pinecone, Sierras interne AI-platform, hvorudtil de genererede over 100 pull requests inden for to dage."
+  },
+  {
+    "id": "copilot_91961f6f",
+    "title": "AI Agents for Expense Reports: Scale with Consistency #shorts",
+    "link": "https://www.youtube.com/shorts/AuhekL9y2tM",
+    "category": "copilot",
+    "tags": [
+      "leadership",
+      "developer"
+    ],
+    "source": "Steve Corey (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-08T17:02:25Z",
+    "display_date": "8. dec. 2026",
+    "summary": "AI agents can turn expense reporting into a consistent, reusable business process—reducing costs, improving efficiency, and making workflows easier to govern and monitor. 🔗 Watch t...",
+    "thumbnail": "https://img.youtube.com/vi/AuhekL9y2tM/hqdefault.jpg",
+    "tldr_da": "AI-agenter kan forenkle reise- og udgifterapporteringsprocessen gennem konsekvent automatisering, hvilket mindsker omkostninger, forbedrer effektiviteten og gør arbejdsgange lettere at overvåge."
+  },
+  {
+    "id": "chatgpt_87fce945",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "category": "chatgpt",
+    "tags": [
+      "leadership",
+      "developer"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-08T17:00:00Z",
+    "display_date": "8. dec. 2026",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "thumbnail": "",
+    "tldr_da": "Officiel opdatering fra OpenAI om modeludvikling, systemopgraderinger og AI-agenter."
+  },
+  {
+    "id": "copilot_e1e9a5a7",
+    "title": "How to Build a Real SharePoint Knowledge Base with Copilot",
+    "link": "https://www.youtube.com/watch?v=Ga1rgbr9IDQ",
+    "category": "copilot",
+    "tags": [
+      "m365",
+      "leadership"
+    ],
+    "source": "Steve Corey (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-08T15:00:45Z",
+    "display_date": "8. dec. 2026",
+    "summary": "Learn how to build an AI-powered SharePoint knowledge base with Microsoft 365 Copilot and unlock your business knowledge. 🔴 Want a custom knowledge base for your business? Book a c...",
+    "thumbnail": "https://img.youtube.com/vi/Ga1rgbr9IDQ/hqdefault.jpg",
+    "tldr_da": "I denne video viser Steve Corey, hvordan du med Microsoft 365 Copilot skaber en AI-støttet videnbase i SharePoint for at udnytte din virksomheds kendskab."
+  },
+  {
+    "id": "chatgpt_004c755c",
+    "title": "How ChatGPT saved my wedding",
+    "link": "https://www.youtube.com/shorts/bZEEQGVNAdA",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-08T14:42:57Z",
+    "display_date": "8. dec. 2026",
+    "summary": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites. Learn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/",
+    "thumbnail": "https://img.youtube.com/vi/bZEEQGVNAdA/hqdefault.jpg",
+    "tldr_da": "ChatGPT hjalp til at oprette en dreamvedkønsløsning med ChatGPT Sites, en enkel og effektiv metode til at bygge en website til bryllupet."
+  },
+  {
+    "id": "copilot_70841aa6",
+    "title": "3 Copilot Skills in Excel for Month-End Reporting",
+    "link": "https://www.youtube.com/shorts/DFCgzryopuQ",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-08T09:00:25Z",
+    "display_date": "8. dec. 2026",
+    "summary": "🔥 Download the Copilot Skills from this video for FREE (+ the Excel file) ➡️ https://davidpba.myflodesk.com/yaoqgoo0oo 📽️ Watch Full Tutorial ➡️ https://www.youtube.com/watch?v=1GQ...",
+    "thumbnail": "https://img.youtube.com/vi/DFCgzryopuQ/hqdefault.jpg",
+    "tldr_da": "I videoen fra David Fortin læres man tre Copilot-færdigheder til månedslukning i Excel, og man kan downloade dem gratis sammen med Excel-filen."
+  },
+  {
+    "id": "chatgpt_0fa0ab41",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-08T07:00:00Z",
+    "display_date": "8. dec. 2026",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "thumbnail": "",
+    "tldr_da": "Perplexity bruger GPT-6 Astra og Sol til at udføre komplekse opgaver, mens ingeniørerne udvikler software med Codex og Daybreak."
+  },
+  {
+    "id": "chatgpt_2c296e29",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "category": "chatgpt",
+    "tags": [
+      "m365",
+      "developer"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-08T04:00:00Z",
+    "display_date": "8. dec. 2026",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "thumbnail": "",
+    "tldr_da": "Officiel opdatering fra OpenAI om modeludvikling, systemopgraderinger og AI-agenter."
+  },
+  {
+    "id": "claude_338c984c",
+    "title": "Too small.",
+    "link": "https://ruben.substack.com/p/delusional",
+    "category": "claude",
+    "tags": [
+      "developer"
+    ],
+    "source": "Ruben Hassid - How to AI",
+    "type": "article",
+    "published_at": "2026-12-08T02:55:30Z",
+    "display_date": "8. dec. 2026",
+    "summary": "You ask Claude for too little. Its own engineers say so. 8 prompts to copy-paste and feel the difference:",
+    "thumbnail": "",
+    "tldr_da": "Claude modtager for få eller for simple opgaver. Selv sine ingeniører anmoder om mere. Prøv 8 givende eksempler til at se forskellen."
+  },
+  {
+    "id": "claude_1cf82181",
+    "title": "A new dwarf planet, hidden in public data",
+    "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "category": "claude",
+    "tags": [
+      "research"
+    ],
+    "source": "Anthropic Research (Claude)",
+    "type": "article",
+    "published_at": "2026-12-07T23:00:00Z",
+    "display_date": "7. dec. 2026",
+    "summary": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives,...",
+    "thumbnail": "",
+    "tldr_da": "En ph.d.-studerende i astrofysik på University of Toronto har brugt Claude til at identificere en ny kandidat for ulveplanet i offentlige teleskoparkiver."
+  },
+  {
+    "id": "copilot_f30ac9db",
+    "title": "Copilot Agents Can Now Call Other Agents (Agent Builder Child Agents)",
+    "link": "https://www.youtube.com/watch?v=fhFKis73AMA",
+    "category": "copilot",
+    "tags": [
+      "developer"
+    ],
+    "source": "Daniel Anderson (Copilot & M365)",
+    "type": "youtube",
+    "published_at": "2026-12-07T20:48:29Z",
+    "display_date": "7. dec. 2026",
+    "summary": "Copilot agents built in Agent Builder can now call other agents. In my tenant there's a new Agents & Skills section on the Configure page, so one parent agent can hand parts of a q...",
+    "thumbnail": "https://img.youtube.com/vi/fhFKis73AMA/hqdefault.jpg",
+    "tldr_da": "Copilot-agenter kan nu kalde på andre agenter, hvilket introducerer en ny \"Agents & Skills\" sektion i konfigurationsafdelingen i Agent Builder."
+  },
+  {
+    "id": "chatgpt_e65b4d6a",
+    "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+    "link": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+    "category": "chatgpt",
+    "tags": [
+      "leadership",
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-07T19:26:37Z",
+    "display_date": "7. dec. 2026",
+    "summary": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working in...",
+    "thumbnail": "https://img.youtube.com/vi/rS0mS78XcGY/hqdefault.jpg",
+    "tldr_da": "FurtherAI bruger GPT-6 og OpenAI's Agenters SDK til at udvikle AI-agenter for forsikringer, som kan håndtere kundesøgner hele vejen til opdaterede poliser."
+  },
+  {
+    "id": "copilot_0d514923",
+    "title": "AI Agents by Email: Work With Copilots Naturally #shorts",
+    "link": "https://www.youtube.com/shorts/YSOy7y1Bco4",
+    "category": "copilot",
+    "tags": [
+      "developer"
+    ],
+    "source": "Steve Corey (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-07T17:55:13Z",
+    "display_date": "7. dec. 2026",
+    "summary": "Forward customer feedback to an AI agent, and it can log and classify the issue, spot similar reports, and suggest follow-up—all within the flow of email. 🔗 Watch the full video: h...",
+    "thumbnail": "https://img.youtube.com/vi/YSOy7y1Bco4/hqdefault.jpg",
+    "tldr_da": "Kunden feedback til en AI-agent via e-mail, som logger, klassificerer og identificerer ensidige rapporter og foreslår følgeopgaver inden for e-mail-fløjen."
+  },
+  {
+    "id": "copilot_70c5bf7f",
+    "title": "8 Ways Microsoft Copilot Just Got Better for December 2026!",
+    "link": "https://www.youtube.com/watch?v=1LoIWnNj6ak",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Scott Brant - Your365Coach (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-07T15:37:02Z",
+    "display_date": "7. dec. 2026",
+    "summary": "👉 Stay ahead of the latest Microsoft 365 Copilot changes with weekly updates, practical tips and new features delivered to your inbox: https://www.your365coach.co.uk/newsletter Mic...",
+    "thumbnail": "https://img.youtube.com/vi/1LoIWnNj6ak/hqdefault.jpg",
+    "tldr_da": "Scott Brant fra Your365Coach deler ugentlige opdateringer om de nyeste forbedringer i Microsoft 365 Copilot via nyhedsbrev."
+  },
+  {
+    "id": "copilot_38a08751",
+    "title": "Top 10 BEST Microsoft Copilot Features of 2026",
+    "link": "https://www.youtube.com/watch?v=5T248SS7HXI",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Mike Tholfsen (Copilot)",
+    "type": "youtube",
+    "published_at": "2026-12-07T12:34:13Z",
+    "display_date": "7. dec. 2026",
+    "summary": "2026 was a huge year for Microsoft Copilot! In this video, I count down my picks for the Top 10 Best Microsoft Copilot Features of 2026, with hands-on demos of each feature. From p...",
+    "thumbnail": "https://img.youtube.com/vi/5T248SS7HXI/hqdefault.jpg",
+    "tldr_da": "I denne video demonstrerer Mike Tholfsen de tredive bedste funktioner af Microsoft Copilot fra 2026, gennem håndholdne demonstrerings videoer af hver funktion."
+  },
+  {
+    "id": "copilot_7802b00e",
+    "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+    "link": "https://www.youtube.com/watch?v=4U6uNznuO98",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Jeff Su (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-07T12:00:33Z",
+    "display_date": "7. dec. 2026",
+    "summary": "📧 Join my free AI newsletter - https://www.jeffsu.org/newsletter/?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=v216 If you tried #GoogleGemini in a chat window and wond...",
+    "thumbnail": "https://img.youtube.com/vi/4U6uNznuO98/hqdefault.jpg",
+    "tldr_da": "Jeff Su præsenterer i en YouTube-video for den nye Google Gemini AI, anviser hvordan man gør brug af den effektivt og inviterer til sin gratis AI nyhedsbrev."
+  },
+  {
+    "id": "copilot_7d5d4105",
+    "title": "First Look: The New SharePoint Agent Chat Web Part (Preview)",
+    "link": "https://www.youtube.com/watch?v=BOqNt5oi628",
+    "category": "copilot",
+    "tags": [
+      "m365",
+      "developer"
+    ],
+    "source": "Daniel Anderson (Copilot & M365)",
+    "type": "youtube",
+    "published_at": "2026-12-07T02:46:20Z",
+    "display_date": "7. dec. 2026",
+    "summary": "The new Agent Chat web part puts your Copilot agents right on a SharePoint page, so people can chat with them without going out into Copilot to find them. I add the web part to a c...",
+    "thumbnail": "https://img.youtube.com/vi/BOqNt5oi628/hqdefault.jpg",
+    "tldr_da": "Ny SharePoint Agent Chat web part tilbyder direkte chat med Copilot agenter direkte på SharePoint sider uden at forlade siden."
+  },
+  {
+    "id": "claude_ffd48faf",
+    "title": "Can coding agents accelerate social science?",
+    "link": "https://www.anthropic.com/research/social-science-rct",
+    "category": "claude",
+    "tags": [
+      "developer",
+      "research"
+    ],
+    "source": "Anthropic Research (Claude)",
+    "type": "article",
+    "published_at": "2026-12-06T23:00:00Z",
+    "display_date": "6. dec. 2026",
+    "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted mo...",
+    "thumbnail": "",
+    "tldr_da": "400 sociale videnskabere fik tilbagewendt adgang til Claude Code, og efter seks måneder startede de 14% flere empiriske projekter end en kontrolgruppe, selvom de ikke havde offentliggjort flere resultater."
+  },
+  {
+    "id": "copilot_1bdf010e",
+    "title": "3 Microsoft Copilot Tips for Beginners (Use It Right)",
+    "link": "https://www.youtube.com/shorts/tUdEYkqnwY8",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-06T11:00:11Z",
+    "display_date": "6. dec. 2026",
+    "summary": "🔥 Grab my free Copilot Cheat Sheet ➡️ https://davidpba.myflodesk.com/dcvh5tisb4 📽️ Watch Full Tutorial ➡️ https://www.youtube.com/watch?v=f0auVDTTpZM 🎓 Copilot Masterclass ➡️ https...",
+    "thumbnail": "https://img.youtube.com/vi/tUdEYkqnwY8/hqdefault.jpg",
+    "tldr_da": "Gennemgang fra David Fortin (Copilot & Excel) af nye Copilot-funktioner, modelindstillinger og praktisk udrulning i M365."
+  },
+  {
+    "id": "chatgpt_870ba927",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-05T08:00:00Z",
+    "display_date": "5. dec. 2026",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "thumbnail": "",
+    "tldr_da": "OpenAI og Anthropic rapporterer om svagheder i nogle online brugte krypteringsmetoder og understøtter hurtigere overgang til NISTs post-kvantiske standarder, der ikke er berørt af de fundne svagheder."
+  },
+  {
+    "id": "claude_5a7dfd93",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "category": "claude",
+    "tags": [
+      "research"
+    ],
+    "source": "Anthropic News (Claude)",
+    "type": "article",
+    "published_at": "2026-12-04T23:00:00Z",
+    "display_date": "4. dec. 2026",
+    "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we...",
+    "thumbnail": "",
+    "tldr_da": "Anthropic og OpenAI har udgivet en joint erklæring om nylige fremskridt inden for kryptografi, herunder svagheder, som forskere uafhængigt af hveranden opdagede under test af ikke endnu fremsatte modeller."
+  },
+  {
+    "id": "chatgpt_13b778c5",
+    "title": "How GoDaddy scales security with OpenAI Daybreak",
+    "link": "https://www.youtube.com/shorts/v_8JKG3rwQc",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T21:31:42Z",
+    "display_date": "4. dec. 2026",
+    "summary": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with pr...",
+    "thumbnail": "https://img.youtube.com/vi/v_8JKG3rwQc/hqdefault.jpg",
+    "tldr_da": "GoDaddy CISO Sarath Geethakumar fra YouTube-video på OpenAI's kanal beretter om, hvordan hans team bruger AI til at skabe sikkerhed, der kan holde tempo med udviklingen."
+  },
+  {
+    "id": "chatgpt_379782d2",
+    "title": "Getting started with dots",
+    "link": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T17:00:05Z",
+    "display_date": "4. dec. 2026",
+    "summary": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention. In this video,...",
+    "thumbnail": "https://img.youtube.com/vi/HyOg_PdrvGg/hqdefault.jpg",
+    "tldr_da": "I denne video introducerer OpenAI den proactive assistent i ChatGPT, kendt som \"dot\", der fortsætter med at arbejde mellem samtaler, lærer dine præferencer og kontrollerer ofte, om noget kræver din opmærksomhed."
+  },
+  {
+    "id": "claude_b06f1bfb",
+    "title": "9 Claude secret commands",
+    "link": "https://ruben.substack.com/p/9-claude-secret-commands",
+    "category": "claude",
+    "tags": [
+      "leadership"
+    ],
+    "source": "Ruben Hassid - How to AI",
+    "type": "article",
+    "published_at": "2026-12-04T15:10:34Z",
+    "display_date": "4. dec. 2026",
+    "summary": "Download it (for free) or just copy the prompt to build your own skills:",
+    "thumbnail": "",
+    "tldr_da": "Artiklen fra Ruben Hassid - How to AI præsenterer ni hemmelige kommandoer for Claude, der kan bruges til at forbedre din interaktion med AI-assistenten, enten ved at downloade dem gratis eller kopiere de angivne prompter."
+  },
+  {
+    "id": "chatgpt_971a0e67",
+    "title": "How GoDaddy scales security with OpenAI Daybreak",
+    "link": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T15:00:37Z",
+    "display_date": "4. dec. 2026",
+    "summary": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with pr...",
+    "thumbnail": "https://img.youtube.com/vi/82q_tzFR-BI/hqdefault.jpg",
+    "tldr_da": "GoDaddy CISO Sarath Geethakumar fra YouTube-video på OpenAI's kanal beretter om, hvordan hans team bruger AI til at skabe sikkerhed, der kan holde tempo med udviklingen."
+  },
+  {
+    "id": "chatgpt_36c9e1ec",
+    "title": "Expanding AI access for California’s public servants",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-04T15:00:00Z",
+    "display_date": "4. dec. 2026",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "thumbnail": "",
+    "tldr_da": "Kaliforniens offentlige myndigheder kan anmode om ChatGPT Enterprise uden månedlig platformgebyr pr. bruger og med 50% rabat på brug."
+  },
+  {
+    "id": "copilot_002978c1",
+    "title": "How to Turn a Meeting into a Project Plan with Copilot",
+    "link": "https://www.youtube.com/shorts/Wo0seZ5DlIo",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-04T11:00:25Z",
+    "display_date": "4. dec. 2026",
+    "summary": "🔥 Get this meeting-to-plan prompt + 9 more I actually use (free PDF) ➡️ https://davidpba.myflodesk.com/100-prompts 📽️ Watch Full Tutorial ➡️ https://www.youtube.com/watch?v=D-DvmrP...",
+    "thumbnail": "https://img.youtube.com/vi/Wo0seZ5DlIo/hqdefault.jpg",
+    "tldr_da": "David Fortin viser, hvordan man med Copilot omsætter møder til projektplaner og tilbyder en gratis PDF med 10 prompt-udtryk samt en fuld tutorial på YouTube."
+  },
+  {
+    "id": "chatgpt_2d26f7b3",
+    "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+    "link": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T06:00:38Z",
+    "display_date": "4. dec. 2026",
+    "summary": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps...",
+    "thumbnail": "https://img.youtube.com/vi/la8wDFOcAbM/hqdefault.jpg",
+    "tldr_da": "I denne YouTube-episode fra OpenAI vises hvordan en hjemmeside for en samtalebasere AI som ChatGPT kan oprettes og dele en indkøbsliste mellem forskellige enheder ved hjelp af et måltidsplanlægningssystem."
+  },
+  {
+    "id": "chatgpt_2d16fc70",
+    "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+    "link": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T06:00:26Z",
+    "display_date": "4. dec. 2026",
+    "summary": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then...",
+    "thumbnail": "https://img.youtube.com/vi/Y0TCFh57s2A/hqdefault.jpg",
+    "tldr_da": "I denne episode forklarer OpenAI, hvordan en side tilkobles Stripe, HubSpot og Linear, og hvilken konto der bruges, når man tilkobler dem."
+  },
+  {
+    "id": "chatgpt_43d71098",
+    "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+    "link": "https://www.youtube.com/watch?v=7WAElql7uJM",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T06:00:15Z",
+    "display_date": "4. dec. 2026",
+    "summary": "So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a comic book portrait of...",
+    "thumbnail": "https://img.youtube.com/vi/7WAElql7uJM/hqdefault.jpg",
+    "tldr_da": "I denne episode viser OpenAI, hvordan du kan integrere AI i din egen webside ved at bruge ChatGPT, med et parti fotoautomat som eksempel, hvor brugeren uploader et billede og får en tegneserieportræt tilbage."
+  },
+  {
+    "id": "chatgpt_ff590f16",
+    "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+    "link": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T06:00:12Z",
+    "display_date": "4. dec. 2026",
+    "summary": "You can call your dot to make changes to a Site while you’re on the go. We try it with a Site for booking courts and ask to see how it would look in dark mode. If you’d like to see...",
+    "thumbnail": "https://img.youtube.com/vi/rjs6HzIq_xc/hqdefault.jpg",
+    "tldr_da": "I OpenAI's YouTube-episode kan du se, hvordan du bruger ChatGPT til at justere en hjemmeside for boksning af baner, herunder en demonstrasjon af mørkt tilvalg."
+  },
+  {
+    "id": "chatgpt_d79831e3",
+    "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+    "link": "https://www.youtube.com/watch?v=tivikEpFTIY",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-04T06:00:10Z",
+    "display_date": "4. dec. 2026",
+    "summary": "In this series, we share a few tips for building with ChatGPT Sites. You don’t have to be a developer to get started. In this first episode, we build an app to plan and log our run...",
+    "thumbnail": "https://img.youtube.com/vi/tivikEpFTIY/hqdefault.jpg",
+    "tldr_da": "Videodemonstration fra OpenAI med fokus på nye modelfunktioner og problemløsning med ChatGPT."
+  },
+  {
+    "id": "claude_932a064b",
+    "title": "Switch.",
+    "link": "https://ruben.substack.com/p/stay-on-chatgpt",
+    "category": "claude",
+    "tags": [
+      "leadership"
+    ],
+    "source": "Ruben Hassid - How to AI",
+    "type": "article",
+    "published_at": "2026-12-04T02:55:33Z",
+    "display_date": "4. dec. 2026",
+    "summary": "Claude & ChatGPT are the same. Stop torturing yourself.",
+    "thumbnail": "",
+    "tldr_da": "Claude og ChatGPT er identiske. Slå op med at tortere dig selv."
+  },
+  {
+    "id": "claude_1f9067fa",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "category": "claude",
+    "tags": [
+      "research"
+    ],
+    "source": "Anthropic Research (Claude)",
+    "type": "article",
+    "published_at": "2026-12-03T23:00:00Z",
+    "display_date": "3. dec. 2026",
+    "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+    "thumbnail": "",
+    "tldr_da": "Jared Kaplan fra Anthropic præsenterer kurven for pretræningsfejl og diskuterer fordele og ulemper ved at bruge fejl til at styre udviklingen af frontliner AI."
+  },
+  {
+    "id": "chatgpt_cb0c8bb2",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-03T23:00:00Z",
+    "display_date": "3. dec. 2026",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "thumbnail": "",
+    "tldr_da": "Sierra fuldførte i to dage arbejde, der normalevis tager tre måneder, ved hjælp af Codex til at udvikle og skabe en intern AI-platform."
+  },
+  {
+    "id": "copilot_3bfba805",
+    "title": "Your Microsoft Teams Files Can Tag Themselves (SharePoint Metadata)",
+    "link": "https://www.youtube.com/watch?v=MxFTjWMxI8Y",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Daniel Anderson (Copilot & M365)",
+    "type": "youtube",
+    "published_at": "2026-12-03T22:08:34Z",
+    "display_date": "3. dec. 2026",
+    "summary": "Every team in Microsoft Teams has a SharePoint site behind it, and every standard channel is a folder in its document library. That means you can get real metadata on your Teams fi...",
+    "thumbnail": "https://img.youtube.com/vi/MxFTjWMxI8Y/hqdefault.jpg",
+    "tldr_da": "I Microsoft Teams kan dokumenter automatisk generere metadata, da hvert team en SharePoint-side og hver kanal en mappe i dokumentbiblioteket har."
+  },
+  {
+    "id": "copilot_40951cbc",
+    "title": "Inside Copilot Studio Agent Accounts w/Thomas Abel from Microsoft",
+    "link": "https://www.youtube.com/watch?v=6pFU6uujGgs",
+    "category": "copilot",
+    "tags": [
+      "developer"
+    ],
+    "source": "Steve Corey (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-03T17:33:41Z",
+    "display_date": "3. dec. 2026",
+    "summary": "Steve Corey talks with Thomas Abel from Microsoft about Agent Accounts in Copilot Studio. They explain how Agent Accounts can give an agent a persistent identity, support email and...",
+    "thumbnail": "https://img.youtube.com/vi/6pFU6uujGgs/hqdefault.jpg",
+    "tldr_da": "Steve Corey interviewerer Thomas Abel fra Microsoft om Agent Accounts i Copilot Studio, der giver agenter en varlig identitet og understøtter email."
+  },
+  {
+    "id": "chatgpt_a0f10973",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "category": "chatgpt",
+    "tags": [
+      "leadership"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-03T13:00:00Z",
+    "display_date": "3. dec. 2026",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "thumbnail": "",
+    "tldr_da": "Intuit og OpenAI har samarbejdet om at udvikle NightFalcon, en løsning der kombinerer deres teknologier til at automatisere sikkerhedsundersøgelser og reparationer."
+  },
+  {
+    "id": "copilot_973e5f48",
+    "title": "How to Make a Gantt Chart in Excel with Copilot",
+    "link": "https://www.youtube.com/shorts/wRpyIANoHpI",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-03T11:00:16Z",
+    "display_date": "3. dec. 2026",
+    "summary": "🔥 Download the free workbook (this Gantt prompt + 6 more Copilot in Excel tips) ➡️ https://davidpba.myflodesk.com/excel-beginners 📽️ Watch Full Tutorial ➡️ https://www.youtube.com/...",
+    "thumbnail": "https://img.youtube.com/vi/wRpyIANoHpI/hqdefault.jpg",
+    "tldr_da": "David Fortin viser, hvordan man laver en Gantt-diagram i Excel med Copilot, og tilbyder en gratis arbejdsbog med flere tips og en fuld tutorial på YouTube."
+  },
+  {
+    "id": "chatgpt_76e8e517",
+    "title": "How we measure alignment",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "category": "chatgpt",
+    "tags": [
+      "research"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-03T11:00:00Z",
+    "display_date": "3. dec. 2026",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "thumbnail": "",
+    "tldr_da": "I OpenAI's blog post beskrives måderne, hvorpå alignment mellem AI og menneskeudviklet normativitet måles gennem statiske evalueringer, overvågning under training og deployment, samt adversarial auditing. Enhver metode illustrerer både styrker og begrænsninger."
+  },
+  {
+    "id": "chatgpt_34afae1a",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "category": "chatgpt",
+    "tags": [
+      "m365"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-03T07:00:00Z",
+    "display_date": "3. dec. 2026",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "thumbnail": "",
+    "tldr_da": "Chefinstallør Oz Benamram fra Pillsbury forklarer, hvordan AI kan hjælpe advokater med at bruge firmaets tidligere juridiske arbejde, mens de beholder deres juridiske vurdering."
+  },
+  {
+    "id": "copilot_803cc07a",
+    "title": "SharePoint Lists Just Got DASHBOARDS! New Copilot HTML Views",
+    "link": "https://www.youtube.com/watch?v=yvtt_DopnOM",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Laura Rogers (Copilot & SharePoint)",
+    "type": "youtube",
+    "published_at": "2026-12-03T05:04:39Z",
+    "display_date": "3. dec. 2026",
+    "summary": "SharePoint lists and libraries now have HTML dashboard views built by Copilot in SharePoint. Describe the view you want in plain English, and Copilot builds an interactive dashboar...",
+    "thumbnail": "https://img.youtube.com/vi/yvtt_DopnOM/hqdefault.jpg",
+    "tldr_da": "Laura Rogers inviterer til Power Hour, en live-møte hver onsdag kl. 11.00 CT, hvor deltagerne kan stemme på næste ukes emne: https://iwmentor.kit.com/power-hour"
+  },
+  {
+    "id": "claude_b190959c",
+    "title": "Looking back on the 2026 midterms",
+    "link": "https://www.anthropic.com/research/2026-midterms",
+    "category": "claude",
+    "tags": [
+      "research"
+    ],
+    "source": "Anthropic Research (Claude)",
+    "type": "article",
+    "published_at": "2026-12-02T23:00:00Z",
+    "display_date": "2. dec. 2026",
+    "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involve...",
+    "thumbnail": "",
+    "tldr_da": "I rapporten fra Claude.ai analyseres brugen af platformen under de amerikanske midterminst valg i 2026, hvor ca. 10% af samtaler den valgdag drejede sig om politik."
+  },
+  {
+    "id": "copilot_bd224891",
+    "title": "Copilot in SharePoint Can Now Build Your Sites (Site Plan Preview)",
+    "link": "https://www.youtube.com/watch?v=hedqo2JkQdc",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Daniel Anderson (Copilot & M365)",
+    "type": "youtube",
+    "published_at": "2026-12-02T22:43:44Z",
+    "display_date": "2. dec. 2026",
+    "summary": "Site plan preview is a built-in skill in Copilot in SharePoint. Ask it for a site, and it plans the whole thing first: the lists, the libraries, the columns and the homepage, shown...",
+    "thumbnail": "https://img.youtube.com/vi/hedqo2JkQdc/hqdefault.jpg",
+    "tldr_da": "I SharePoint kan Copilot nu oprette hjemmesider ved at planlægge listen, biblioteker, kolonner og startside baseret på en brugeranmodning."
+  },
+  {
+    "id": "chatgpt_676fa2e4",
+    "title": "The demand for frontier intelligence",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "category": "chatgpt",
+    "tags": [
+      "leadership",
+      "research"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-02T19:00:00Z",
+    "display_date": "2. dec. 2026",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "thumbnail": "",
+    "tldr_da": "OpenAI Economic Research undersøger, hvordan anvendelsen af frontvandende modeler for fornuftig reasoning i virksomheder vokser og hvordan brugen skelnes på baggrund af roller og kapaciteter."
+  },
+  {
+    "id": "chatgpt_6238cbd6",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-02T19:00:00Z",
+    "display_date": "2. dec. 2026",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "thumbnail": "",
+    "tldr_da": "George Yoshida, CIO af Leave a Nest, fandt dagen før et seminar ud af en forældet slide, og deler hvordan hans dot også hjælper med at håndtere IT-anmodninger i Slack."
+  },
+  {
+    "id": "copilot_7b206bd3",
+    "title": "The End of Copilot Notebooks? Use Workspaces Instead....",
+    "link": "https://www.youtube.com/watch?v=Iw2mm9Nu_0k",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Scott Brant - Your365Coach (YouTube)",
+    "type": "youtube",
+    "published_at": "2026-12-02T16:47:07Z",
+    "display_date": "2. dec. 2026",
+    "summary": "👉 Master Microsoft Copilot with practical, hands-on training designed to help you get more from Copilot at work: https://www.your365coach.co.uk Microsoft 365 Copilot Notebooks are...",
+    "thumbnail": "https://img.youtube.com/vi/Iw2mm9Nu_0k/hqdefault.jpg",
+    "tldr_da": "videoer fra Scott Brant på YouTube diskuterer brugen af Workspaces i stedet for Copilot Notebooks i Microsoft 365 Copilot og tilbyder praktisk, hånden på hjerte træning for at optimere Copilots brug på arbejde."
+  },
+  {
+    "id": "copilot_811ee552",
+    "title": "Introducing Microsoft Classroom – Everything You Need to Know",
+    "link": "https://www.youtube.com/watch?v=5cjdI7hC4M4",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "Mike Tholfsen (Copilot)",
+    "type": "youtube",
+    "published_at": "2026-12-02T12:05:34Z",
+    "display_date": "2. dec. 2026",
+    "summary": "In this video, I give you a first look at the newly announced Microsoft Classroom, a standalone Microsoft 365 Education experience built specifically for teaching and learning. Mic...",
+    "thumbnail": "https://img.youtube.com/vi/5cjdI7hC4M4/hqdefault.jpg",
+    "tldr_da": "I denne video introducerer Mike Tholfsen Microsoft Classroom, en standalone oplevelse inden for Microsoft 365 Education, der er designet specifikt til undervisning og læring."
+  },
+  {
+    "id": "copilot_037b3f86",
+    "title": "How to Build a Project Tracker with Copilot in Excel",
+    "link": "https://www.youtube.com/shorts/qtgoxEz6NIg",
+    "category": "copilot",
+    "tags": [
+      "m365"
+    ],
+    "source": "David Fortin (Copilot & Excel)",
+    "type": "youtube",
+    "published_at": "2026-12-02T10:15:36Z",
+    "display_date": "2. dec. 2026",
+    "summary": "🔥 Download the free workbook (the meeting transcript + every prompt) ➡️ https://davidpba.myflodesk.com/excel-beginners 📽️ Watch Full Tutorial ➡️ https://www.youtube.com/watch?v=bz9...",
+    "thumbnail": "https://img.youtube.com/vi/qtgoxEz6NIg/hqdefault.jpg",
+    "tldr_da": "David Fortin viser, hvordan man opbygger en projekttracker med Copilot i Excel, og tilbyder en gratis arbejdsbog med samtaleprotokoller og prompts. videoer på YouTube."
+  },
+  {
     "id": "chatgpt_c7272816",
     "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
     "link": "https://www.youtube.com/shorts/45YGVZc8Rp4",
@@ -14,6 +1039,54 @@
     "summary": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent. https://openai.com/events/aws-reinvent/",
     "thumbnail": "https://img.youtube.com/vi/45YGVZc8Rp4/hqdefault.jpg",
     "tldr_da": "Videodemonstration fra OpenAI med fokus på nye modelfunktioner og problemløsning med ChatGPT."
+  },
+  {
+    "id": "chatgpt_395ef68e",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "category": "chatgpt",
+    "tags": [
+      "developer"
+    ],
+    "source": "OpenAI Blog (ChatGPT)",
+    "type": "article",
+    "published_at": "2026-12-02T00:05:00Z",
+    "display_date": "2. dec. 2026",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "thumbnail": "",
+    "tldr_da": "OpenAI og Salesforce udvides deres samarbejde, så ChatGPT og dots får integrerede workflows for salg, markedsføring og indtægtsadministration."
+  },
+  {
+    "id": "claude_5d571233",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "category": "claude",
+    "tags": [
+      "leadership"
+    ],
+    "source": "Anthropic News (Claude)",
+    "type": "article",
+    "published_at": "2026-12-01T23:00:00Z",
+    "display_date": "1. dec. 2026",
+    "summary": "Joint statement on transition to post-quantum cryptography",
+    "thumbnail": "",
+    "tldr_da": "En joint erklæring om overgangen til post-kvantemaskinskaberet kryptografi er udstedt af Anthropic News (Claude)."
+  },
+  {
+    "id": "claude_66ac816a",
+    "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+    "link": "https://www.anthropic.com/research/wellbeing-ai-use",
+    "category": "claude",
+    "tags": [
+      "research"
+    ],
+    "source": "Anthropic Research (Claude)",
+    "type": "article",
+    "published_at": "2026-12-01T23:00:00Z",
+    "display_date": "1. dec. 2026",
+    "summary": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+    "thumbnail": "",
+    "tldr_da": "En undersøgelse af omkring 2,000 brugere af Claude viser, at deres tilgang til AI har større indflydelse på deres velbefindelse end brugstiden."
   },
   {
     "id": "chatgpt_23d004fb",
@@ -161,22 +1234,6 @@
     "tldr_da": "I videoer fra OpenAI på YouTube beskrives udviklingen og indvirkning af ChatGPT de sidste fire år."
   },
   {
-    "id": "copilot_803cc07a",
-    "title": "Power Hour: 12/2",
-    "link": "https://www.youtube.com/watch?v=yvtt_DopnOM",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Laura Rogers (Copilot & SharePoint)",
-    "type": "youtube",
-    "published_at": "2026-11-30T15:58:51Z",
-    "display_date": "30. nov. 2026",
-    "summary": "🔹 Join Power Hour live every Wednesday at 11am CT and vote on next week’s topic: https://iwmentor.kit.com/power-hour",
-    "thumbnail": "https://img.youtube.com/vi/yvtt_DopnOM/hqdefault.jpg",
-    "tldr_da": "Laura Rogers inviterer til Power Hour, en live-møte hver onsdag kl. 11.00 CT, hvor deltagerne kan stemme på næste ukes emne: https://iwmentor.kit.com/power-hour"
-  },
-  {
     "id": "copilot_bcfe65ec",
     "title": "9 New Features in Microsoft Copilot You Need to Try (December 2026)",
     "link": "https://www.youtube.com/watch?v=oMZZcdxmY_s",
@@ -260,7 +1317,7 @@
   },
   {
     "id": "copilot_037e5764",
-    "title": "Microsoft Just Changed the Game at Ignite",
+    "title": "Keynote Reaction At Microsoft Ignite 2026",
     "link": "https://www.youtube.com/watch?v=-kZUe9dEy9Y",
     "category": "copilot",
     "tags": [
@@ -1348,7 +2405,7 @@
   },
   {
     "id": "copilot_454c8c83",
-    "title": "Copilot Studio Workflows vs Power Automate: Which Should You Use?",
+    "title": "Copilot Studio Workflows: 5 Superpowers Cloud Flows Don’t Have",
     "link": "https://www.youtube.com/watch?v=gjY9pkuJ-fE",
     "category": "copilot",
     "tags": [
@@ -2140,1069 +3197,6 @@
     "summary": "⏬Download my free Microsoft Copilot Cheat Sheet (10,000+ downloads) 👉https://davidpba.myflodesk.com/dcvh5tisb4 🔥Join 6,000+ Busy professionals learning Microsoft Copilot➡️https://l...",
     "thumbnail": "https://img.youtube.com/vi/L7IPWsJjaY4/hqdefault.jpg",
     "tldr_da": "David Fortin udkender en gratis cheat sheet for Microsoft Copilot og inviterer professionelle til at deltage i en community med over 6.000 medlemmer, der lærer og deler viden om Copilot."
-  },
-  {
-    "id": "claude_de1b7e76",
-    "title": "4 prompts to erase your data from people-search sites",
-    "link": "https://ruben.substack.com/p/4-prompts-to-erase-your-data-from",
-    "category": "claude",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Ruben Hassid - How to AI",
-    "type": "article",
-    "published_at": "2026-11-15T03:23:37Z",
-    "display_date": "15. nov. 2026",
-    "summary": "Paste into Claude or ChatGPT, in order, in the same chat.",
-    "thumbnail": "",
-    "tldr_da": "Ruben Hassid fra How to AI giver anvisninger på hvordan man kan bruge AI-assisterede chatbotter som Claude eller ChatGPT for at fjerne sin data fra people-search nettsteder ved at indsætte 4 bestemte prompts i chatten."
-  },
-  {
-    "id": "chatgpt_4815987a",
-    "title": "6 Underrated Ways to Use ChatGPT",
-    "link": "https://www.youtube.com/shorts/ErOVIC-MGVA",
-    "category": "chatgpt",
-    "tags": [
-      "leadership"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-13T17:15:41Z",
-    "display_date": "13. nov. 2026",
-    "summary": "We asked 6 people for their most underrated way to use ChatGPT. Their answers covered personal style, everyday logistics, and stopping random subscription charges. What’s yours?",
-    "thumbnail": "https://img.youtube.com/vi/ErOVIC-MGVA/hqdefault.jpg",
-    "tldr_da": "Videodemonstration fra OpenAI med fokus på nye modelfunktioner og problemløsning med ChatGPT."
-  },
-  {
-    "id": "chatgpt_19c6aea8",
-    "title": "How Mozilla uses GPT-6 Cyber to find and fix Firefox vulnerabilities",
-    "link": "https://www.youtube.com/watch?v=PkAmyub12K8",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-13T15:56:45Z",
-    "display_date": "13. nov. 2026",
-    "summary": "Mozilla is combining decades of security engineering with AI agents to strengthen Firefox’s defenses. Brian Grinstead joins OpenAI’s Clint Gibler to discuss how the team prioritize...",
-    "thumbnail": "https://img.youtube.com/vi/PkAmyub12K8/hqdefault.jpg",
-    "tldr_da": "Mozilla bruger AI til at identificere og rette op på sikkerhedsrisici i Firefox, kombineret med deres ekspertheder i sikkerhedsteknologi. Brian Grinstead fra Mozilla diskuterer med OpenAI, hvordan de prioriterer og håndterer disse udfordringer."
-  },
-  {
-    "id": "chatgpt_70af7153",
-    "title": "How Mozilla strengthens Firefox security with GPT-6 Cyber",
-    "link": "https://www.youtube.com/shorts/pfbfZKxUEDQ",
-    "category": "chatgpt",
-    "tags": [
-      "leadership"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-13T15:38:23Z",
-    "display_date": "13. nov. 2026",
-    "summary": "Mozilla’s Brian Grinstead shares how early testing with GPT-6 Cyber identified new vulnerabilities and opportunities to strengthen Firefox’s defenses, helping the team work toward...",
-    "thumbnail": "https://img.youtube.com/vi/pfbfZKxUEDQ/hqdefault.jpg",
-    "tldr_da": "Mozilla deler, hvordan brug af GPT-6 Cyber har opdaget nye sårbarheder og muligheder for at styrke Firefox's sikkerhed."
-  },
-  {
-    "id": "chatgpt_79d13e04",
-    "title": "Introducing ChatGPT Wallet",
-    "link": "https://openai.com/index/introducing-chatgpt-wallet",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-13T14:00:00Z",
-    "display_date": "13. nov. 2026",
-    "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-    "thumbnail": "",
-    "tldr_da": "ChatGPT Wallet er en sikker metode til at gennemføre køb med brugerenes godkendelse og eksisterende kortbeskyttelser for agenter i ChatGPT Work, Codex og dots."
-  },
-  {
-    "id": "copilot_04b41372",
-    "title": "What Ignite Announcements Mean for Business Leaders",
-    "link": "https://www.youtube.com/watch?v=-YH6zLRTwwQ",
-    "category": "copilot",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Steve Corey (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-13T12:45:43Z",
-    "display_date": "13. nov. 2026",
-    "summary": "Steve Corey looks ahead to Microsoft Ignite while examining the operational work required before and after an AI rollout. He explains why governance, oversharing, shadow AI, and en...",
-    "thumbnail": "https://img.youtube.com/vi/-YH6zLRTwwQ/hqdefault.jpg",
-    "tldr_da": "Steve Corey analyserer Microsoft Ignite og understreger de operativa udfordringer for virksomheder i forbindelse med en AI-udfodring, herunder governance, overdeling af sensible informationer og skjult AI-brug."
-  },
-  {
-    "id": "copilot_a00ba480",
-    "title": "Interactive Forms in SharePoint with Copilot (Build Once, Reuse as a Skill)",
-    "link": "https://www.youtube.com/watch?v=AXc9F45JL2I",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-13T10:38:51Z",
-    "display_date": "13. nov. 2026",
-    "summary": "Copilot in SharePoint can now build interactive forms over the top of your lists and libraries. In this video I build one from a single prompt, use it to update a list, then save i...",
-    "thumbnail": "https://img.youtube.com/vi/AXc9F45JL2I/hqdefault.jpg",
-    "tldr_da": "I videoen viser Daniel Anderson, hvordan Copilot i SharePoint kan bruges til at oprette interaktive former over for lister og biblioteker. Formen oprettes fra en enkelt prompt, bruges til at opdatere en liste og gemmes som en genbrugbar evne."
-  },
-  {
-    "id": "chatgpt_db3076ba",
-    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "link": "https://openai.com/business/customer-stories/shield",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-13T07:00:00Z",
-    "display_date": "13. nov. 2026",
-    "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-    "thumbnail": "",
-    "tldr_da": "Shield bruger OpenAI til at hjælpe IT-teknikere med at overdrage arbejde i forældede portaler, så deres Forge-agenter kan navigere systemer, så teknicere kan fokusere på problemer, der kræver deres vurdering."
-  },
-  {
-    "id": "claude_8475e1a5",
-    "title": "Prompt 5.2.",
-    "link": "https://ruben.substack.com/p/prompt-52",
-    "category": "claude",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Ruben Hassid - How to AI",
-    "type": "article",
-    "published_at": "2026-11-13T02:55:32Z",
-    "display_date": "13. nov. 2026",
-    "summary": "How to prompt the new Fable 5.2, the smartest AI on the market.",
-    "thumbnail": "",
-    "tldr_da": "Ruben Hassid fra How to AI præsenterer anvisninger til at bruge den intelligente nye AI, Fable 5.2."
-  },
-  {
-    "id": "copilot_7f9b0871",
-    "title": "I Spent $30 on Fable 5.2 in Copilot Cowork. Here’s the Video It Made",
-    "link": "https://www.youtube.com/watch?v=BppPjxf7Zn8",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-12T23:45:08Z",
-    "display_date": "12. nov. 2026",
-    "summary": "Full write-up and the full Fable 5.2 brief: https://www.danielanderson.io/articles/fable-5-2-copilot-cowork-explainer-video/ I tested Fable 5.2 in Copilot Cowork with one brief at...",
-    "thumbnail": "https://img.youtube.com/vi/BppPjxf7Zn8/hqdefault.jpg",
-    "tldr_da": "Daniel Anderson præsenterer på sin blog en video, som han lavede med Fable 5.2 i Copilot Cowork efter en kort opgavebeskrivelse."
-  },
-  {
-    "id": "claude_058ddecd",
-    "title": "Building strong safety evaluations",
-    "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-    "category": "claude",
-    "tags": [
-      "leadership",
-      "research"
-    ],
-    "source": "Anthropic Research (Claude)",
-    "type": "article",
-    "published_at": "2026-11-12T23:00:00Z",
-    "display_date": "12. nov. 2026",
-    "summary": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
-    "thumbnail": "",
-    "tldr_da": "Anbefalinger for at designe, gennemføre og rapportere sikkerhedsvurderinger baseret på egne erfaringer."
-  },
-  {
-    "id": "chatgpt_c4184858",
-    "title": "Cyber at the Frontier: Introducing Daybreak Red Team & Daybreak Defense Factory",
-    "link": "https://www.youtube.com/watch?v=YmxpxJZvm4M",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "research"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-12T21:37:14Z",
-    "display_date": "12. nov. 2026",
-    "summary": "Greg Brockman, Nancy Wang, Fouad Matin, Clint Gibler, Alexander Thiemann, and Matt Boyle took the stage at Cyber at the Frontier, where OpenAI introduced two cybersecurity products...",
-    "thumbnail": "https://img.youtube.com/vi/YmxpxJZvm4M/hqdefault.jpg",
-    "tldr_da": "En levende keynote præsentering fra OpenAI med deres nyeste cyber-annonceringer."
-  },
-  {
-    "id": "chatgpt_bff67df7",
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "link": "https://openai.com/business/customer-stories/amplitude",
-    "category": "chatgpt",
-    "tags": [
-      "m365",
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-12T19:00:00Z",
-    "display_date": "12. nov. 2026",
-    "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-    "thumbnail": "",
-    "tldr_da": "Amplitude bruger OpenAI modeller til at udvikle Wave, en proaktiv produktagent, der identificerer, implementerer og vurderer forbedringer i produkterne i mindre end to dage."
-  },
-  {
-    "id": "chatgpt_0e0766ec",
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "link": "https://openai.com/business/customer-stories/gondola",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-12T11:00:00Z",
-    "display_date": "12. nov. 2026",
-    "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-    "thumbnail": "",
-    "tldr_da": "Gondola fordobler indtægt, mens Codex øger lederens udbringning med 50% og forenkler daglige opgaver for creatives."
-  },
-  {
-    "id": "chatgpt_9df9e970",
-    "title": "What Codex Unlocks for Holiday Extras",
-    "link": "https://www.youtube.com/watch?v=vu3YlUMkvyg",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-12T08:45:17Z",
-    "display_date": "12. nov. 2026",
-    "summary": "What happens when the people who understand your customers can build the software to help them? At Holiday Extras, Codex is helping turn that ambition into reality—from rebuilding...",
-    "thumbnail": "https://img.youtube.com/vi/vu3YlUMkvyg/hqdefault.jpg",
-    "tldr_da": "I Holiday Extras benytter de medarbejderes forståelse af kunderne til at udvikle software, der styrker denne forståelse, hvilket Codex bidrager til gennem nyskabende programmer."
-  },
-  {
-    "id": "chatgpt_d8a1aef3",
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-12T08:30:00Z",
-    "display_date": "12. nov. 2026",
-    "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-    "thumbnail": "",
-    "tldr_da": "Holiday Extras bruger Codex til at omforme kundekundskab til bedre app-er, højere bokningskonvertering og nye vækstmuligheder."
-  },
-  {
-    "id": "copilot_7cf68696",
-    "title": "SharePoint Knowledge Base: Let Copilot Build It For You",
-    "link": "https://www.youtube.com/watch?v=1VTfZ8qzR_4",
-    "category": "copilot",
-    "tags": [
-      "m365",
-      "developer"
-    ],
-    "source": "Laura Rogers (Copilot & SharePoint)",
-    "type": "youtube",
-    "published_at": "2026-11-12T05:16:40Z",
-    "display_date": "12. nov. 2026",
-    "summary": "Let’s take a look at the brand-new SharePoint knowledge base. It’s a curated home for your team’s know-how, built for people and also for Copilot and agents to use as grounding. In...",
-    "thumbnail": "https://img.youtube.com/vi/1VTfZ8qzR_4/hqdefault.jpg",
-    "tldr_da": "Laura Rogers introducerer den nye SharePoint videndatabase, en kurateret hjemme for teams viden, som er bygget til både mennesker og Copilot at bruge som reference."
-  },
-  {
-    "id": "chatgpt_49cf590d",
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "category": "chatgpt",
-    "tags": [
-      "m365",
-      "leadership"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-11T23:00:00Z",
-    "display_date": "11. nov. 2026",
-    "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-    "thumbnail": "",
-    "tldr_da": "Officiel opdatering fra OpenAI om modeludvikling, systemopgraderinger og AI-agenter."
-  },
-  {
-    "id": "chatgpt_34c6d4ac",
-    "title": "Supporting research on AI and children’s safety",
-    "link": "https://openai.com/index/children-first-declaration",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "research"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-11T23:00:00Z",
-    "display_date": "11. nov. 2026",
-    "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-    "thumbnail": "",
-    "tldr_da": "OpenAI investerer 2 millioner dollar i forskning om AI og børns sikkerhed, der fokuserer på at udvikle fællesevne til at måle risici og muligheder for unge mennesker."
-  },
-  {
-    "id": "chatgpt_b35fd64c",
-    "title": "How to request and enable Daybreak Blue",
-    "link": "https://www.youtube.com/watch?v=NS220dAaRMo",
-    "category": "chatgpt",
-    "tags": [
-      "m365",
-      "leadership",
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T20:10:28Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Learn how to request access to Daybreak Blue and enable it for your workspace and API organization. This walkthrough covers business verification, workspace permissions, role-based...",
-    "thumbnail": "https://img.youtube.com/vi/NS220dAaRMo/hqdefault.jpg",
-    "tldr_da": "Videodemonstration fra OpenAI med fokus på nye modelfunktioner og problemløsning med ChatGPT."
-  },
-  {
-    "id": "chatgpt_1f7f81b0",
-    "title": "How to enable PR security reviews with Codex Security",
-    "link": "https://www.youtube.com/watch?v=vdBDMj2UhDg",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T20:10:24Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Bring security reviews into your pull request workflow with Codex Security. Learn how to check your GitHub connection, request a review, work through a fix, and review the change a...",
-    "thumbnail": "https://img.youtube.com/vi/vdBDMj2UhDg/hqdefault.jpg",
-    "tldr_da": "Lær, hvordan du kan integrere sikkerhedsrevisioner i ditt pull request-arbejdsflade med Codex Security. Se gennem forbindelse til GitHub, foreslag til revision og gennemgang af ændringer."
-  },
-  {
-    "id": "chatgpt_cf752b12",
-    "title": "ChatGPT Images: Three Ways to Get Started",
-    "link": "https://www.youtube.com/watch?v=CrrpfvbNyMw",
-    "category": "chatgpt",
-    "tags": [
-      "leadership"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T20:10:10Z",
-    "display_date": "11. nov. 2026",
-    "summary": "ChatGPT Images lets you create new images and edit existing images directly inside ChatGPT. Turn plain-language prompts into original images, explore different visual directions. I...",
-    "thumbnail": "https://img.youtube.com/vi/CrrpfvbNyMw/hqdefault.jpg",
-    "tldr_da": "ChatGPT Images giver mulighed for at skabe og redigere billeder direkte i ChatGPT ved at omsætte simple tekstsammensætninger til originale billeder."
-  },
-  {
-    "id": "chatgpt_975a5840",
-    "title": "How to run your first Codex Security scan",
-    "link": "https://www.youtube.com/watch?v=hUhr0JiVZZs",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T20:10:05Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Get started with Codex Security, from installing the plugin to running your first scan. Learn how to select a repository, add context, review findings, and generate a patch. Then f...",
-    "thumbnail": "https://img.youtube.com/vi/hUhr0JiVZZs/hqdefault.jpg",
-    "tldr_da": "I denne YouTube-video fra OpenAI får du en guide til at installere og anvende Codex Security, fra at udføre din første scan over at generere en rettelserpatch."
-  },
-  {
-    "id": "copilot_4324abc9",
-    "title": "Why SharePoint Site Columns Matter More With Copilot (Full Demo)",
-    "link": "https://www.youtube.com/watch?v=w-UbnqD9oeY",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-11T17:00:19Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Good SharePoint information architecture is worth more now that Copilot is reading your content. In this video I build 2 site columns, add them to 3 document libraries, and then ha...",
-    "thumbnail": "https://img.youtube.com/vi/w-UbnqD9oeY/hqdefault.jpg",
-    "tldr_da": "I denne video demonstrerer Daniel Anderson, hvordan god SharePoint-arkitektur vurdere sig højt med Copilot, ved at oprette og bruge site-kolonner i dokumentbiblioteker."
-  },
-  {
-    "id": "chatgpt_55a31f64",
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-11T07:00:00Z",
-    "display_date": "11. nov. 2026",
-    "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-    "thumbnail": "",
-    "tldr_da": "Over 20.000 veteraner og servicemedlemmer har klargjort et gratis år med ChatGPT Plus, som de bruger til at forberede sig på deres civile karrierer."
-  },
-  {
-    "id": "copilot_3685eb23",
-    "title": "Role-Specific Agents, Copilot Studio, and the Case for Right-Sizing AI",
-    "link": "https://stevecorey.com/role-specific-agents-and-the-case-for-right-sizing-ai/",
-    "category": "copilot",
-    "tags": [
-      "developer"
-    ],
-    "source": "Steve Corey Insights (Blog)",
-    "type": "article",
-    "published_at": "2026-11-11T07:00:00Z",
-    "display_date": "11. nov. 2026",
-    "summary": "",
-    "thumbnail": "",
-    "tldr_da": "Bloggen diskuterer brug af rollespecifikke agenter og Copilot Studio for at optimere AI-integration og argumenterer for at justere AI-løsninger til de specifikke behov de skal opfylde."
-  },
-  {
-    "id": "chatgpt_227e6660",
-    "title": "Building with GPT-Live and Image Generation | DevDay 2026",
-    "link": "https://www.youtube.com/watch?v=jDxKzlGLCas",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T00:24:08Z",
-    "display_date": "11. nov. 2026",
-    "summary": "See GPT-Live brainstorm, play games, and create images while coordinating work in the background. Learn to add voice to agents and design for delegation, latency, interruptions, an...",
-    "thumbnail": "https://img.youtube.com/vi/jDxKzlGLCas/hqdefault.jpg",
-    "tldr_da": "På DevDay 2026 præsenterer OpenAI GPT-Live, en teknologi der tillader brainstorming, spilspil, og billedeoprettelse, samtidig med at den koordinerer arbejde i baggrunden. Se demonstrationer af, hvordan man tilføjer stemme til agenter og designe systemer til delegation, for"
-  },
-  {
-    "id": "chatgpt_5450c898",
-    "title": "Build What’s Next on the ChatGPT Platform with Plugins | DevDay 2026",
-    "link": "https://www.youtube.com/watch?v=pIW_8VyvCuQ",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T00:24:08Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Bring your tools, knowledge, and interfaces into ChatGPT and Codex with plugin extensions. Through live demos, learn how to turn an idea into a useful experience, share it, and rea...",
-    "thumbnail": "https://img.youtube.com/vi/pIW_8VyvCuQ/hqdefault.jpg",
-    "tldr_da": "Videodemonstration fra OpenAI med fokus på nye modelfunktioner og problemløsning med ChatGPT."
-  },
-  {
-    "id": "chatgpt_ee42de0c",
-    "title": "Sites and the Next Generation of Web Apps | DevDay 2026",
-    "link": "https://www.youtube.com/watch?v=QRm7VNMnurA",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T00:24:07Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Turn an idea into an interactive web experience with Astra, ChatGPT Sites, and WebMCP. Learn how to build new kinds of interfaces alongside your colleagues and agents.",
-    "thumbnail": "https://img.youtube.com/vi/QRm7VNMnurA/hqdefault.jpg",
-    "tldr_da": "Lær at omsætte ideer til interaktive weboplevelser med Astra, ChatGPT Sites og WebMCP. Del dydebegreb om nye webapplikationer med kolleger og intelligente agenters støtte."
-  },
-  {
-    "id": "chatgpt_85cb5fec",
-    "title": "What Will You Build With Coding Agents That Don’t Quit? | DevDay 2026",
-    "link": "https://www.youtube.com/watch?v=U1IVZy9FhVQ",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T00:24:07Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Learn from a Codex run that spent over 1,000 hours keeping builds and tests passing. Explore how to choose recurring tasks, improve feedback, manage token budgets, and decide when...",
-    "thumbnail": "https://img.youtube.com/vi/U1IVZy9FhVQ/hqdefault.jpg",
-    "tldr_da": "I OpenAI's YouTube-video fra DevDay 2026 beskrives en Codex-runde, der over 1.000 timer har opretholdt passende bygge- og testprocedurer. Videoen handler om at vælge gentagne opgaver, forbedre feedback, administrere tokenbudgetter og beslutte tidspunkter for handlinger."
-  },
-  {
-    "id": "chatgpt_9a6badb3",
-    "title": "Harness-as-a-Service: Building with the Agents API | DevDay 2026",
-    "link": "https://www.youtube.com/watch?v=b7l_Dhe1h8M",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T00:24:07Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Build with the Codex harness through the Agents API. Learn how to run agents in your environment, keep long-running tasks going, and understand which infrastructure OpenAI manages.",
-    "thumbnail": "https://img.youtube.com/vi/b7l_Dhe1h8M/hqdefault.jpg",
-    "tldr_da": "På DevDay 2026 præsenteres for, hvordan man bruger OpenAI's Agents API til at bygge på Codex-træk, kørere agenter i sin egen miljø og holder langvarige opgaver i live, mens man forstår hvilket infrastruktur OpenAI administrerer."
-  },
-  {
-    "id": "chatgpt_c0c23dba",
-    "title": "Codex Security: From Vulnerability to Verified Fix | DevDay 2026",
-    "link": "https://www.youtube.com/watch?v=gUQN7juxvVI",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T00:24:07Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Find and fix vulnerabilities with OpenAI’s cyber models and open-source CLI and SDK. Learn to scan large codebases, catch issues in pull requests, and verify fixes, drawing on Open...",
-    "thumbnail": "https://img.youtube.com/vi/gUQN7juxvVI/hqdefault.jpg",
-    "tldr_da": "OpenAI præsenterer cybermodeller, CLI og SDK til at identificere og rette op på sikkerhedsrisici i kodesetninger, scanne store kodesamlinger og kontrollere rettelser i pull requests."
-  },
-  {
-    "id": "chatgpt_74f96650",
-    "title": "What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026",
-    "link": "https://www.youtube.com/watch?v=nAubbmlhPfI",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-11T00:24:07Z",
-    "display_date": "11. nov. 2026",
-    "summary": "Trace the evolution from simple agent loops to collaborating agents. Explore the design choices and model advances behind that shift, and take a closer look at what comes next.",
-    "thumbnail": "https://img.youtube.com/vi/nAubbmlhPfI/hqdefault.jpg",
-    "tldr_da": "Videoen fra DevDay 2026 på YouTube af OpenAI følger evolutionen fra enkelte agentloop til samarbejdende agenter og undersøger fremtidige designvalg og modeludviklinger."
-  },
-  {
-    "id": "chatgpt_cc75dd11",
-    "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-    "link": "https://openai.com/index/jiostar-vijay-seshadri",
-    "category": "chatgpt",
-    "tags": [
-      "research"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-10T23:00:00Z",
-    "display_date": "10. nov. 2026",
-    "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-    "thumbnail": "",
-    "tldr_da": "JioStar's Vijay Seshadri fra OpenAI beskæftiger sig med AI-forskning på skala med 500 millioner brugere, deler erfaringer med evalueringer, sikkerhedsregler og implementering i produktion."
-  },
-  {
-    "id": "copilot_9f0e1674",
-    "title": "Copilot builds a live SharePoint dashboard view from one prompt",
-    "link": "https://www.youtube.com/shorts/RiUvPtqP3pQ",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-10T22:14:30Z",
-    "display_date": "10. nov. 2026",
-    "summary": "HTML list and library views are now out in SharePoint. Describe the view you want in plain English and Copilot builds it inside the list, live and linked to your data. Change a row...",
-    "thumbnail": "https://img.youtube.com/vi/RiUvPtqP3pQ/hqdefault.jpg",
-    "tldr_da": "Copilot skaber i SharePoint en live dashboard visning baseret på en enkelt prompt, hvilket forbinder visningen med din data i listeformat.ændringer i en række opdateres i realtid."
-  },
-  {
-    "id": "copilot_e099fb82",
-    "title": "Copilot Can Now Build in SharePoint For You: SharePoint Tools in Work IQ",
-    "link": "https://www.youtube.com/watch?v=bCrJmlbbEYE",
-    "category": "copilot",
-    "tags": [
-      "m365",
-      "developer"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-10T20:51:32Z",
-    "display_date": "10. nov. 2026",
-    "summary": "SharePoint tools in Work IQ bring more than 60 SharePoint operations to Copilot Chat and to the agents you build in Copilot Studio. In this video I hand real SharePoint work to Cop...",
-    "thumbnail": "https://img.youtube.com/vi/bCrJmlbbEYE/hqdefault.jpg",
-    "tldr_da": "Gennemgang fra Daniel Anderson (Copilot & M365) af nye Copilot-funktioner, modelindstillinger og praktisk udrulning i M365."
-  },
-  {
-    "id": "chatgpt_45882204",
-    "title": "Answering your questions about GPT-Live",
-    "link": "https://www.youtube.com/watch?v=5YXlrzC_RYE",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T20:10:08Z",
-    "display_date": "10. nov. 2026",
-    "summary": "We’re answering the internet’s questions about GPT-Live, starting with how it’s different from earlier voice models and what developers are using it for. Already building with GPT-...",
-    "thumbnail": "https://img.youtube.com/vi/5YXlrzC_RYE/hqdefault.jpg",
-    "tldr_da": "OpenAI besvarer internettets spørgsmål om GPT-Live, herunder hvordan det forskelser fra tidligere lydmodeller og hvilke udviklere bruger det til."
-  },
-  {
-    "id": "chatgpt_bccf8a14",
-    "title": "Introducing Businesses in ChatGPT in beta",
-    "link": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
-    "category": "chatgpt",
-    "tags": [
-      "leadership"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T17:07:12Z",
-    "display_date": "10. nov. 2026",
-    "summary": "Now in beta: Businesses in ChatGPT. Claim your business, manage your information, and get insights on how people engage with you. With Business Hub, verified businesses can update...",
-    "thumbnail": "https://img.youtube.com/vi/Z9k5oI3Paoc/hqdefault.jpg",
-    "tldr_da": "I beta-udgivelse: Firmaer i ChatGPT. Be dig for dit firma, administrer information og få indsigt i, hvordan folk interagerer med dig. Verificerede virksomheder kan updatere via Business Hub."
-  },
-  {
-    "id": "copilot_5054266e",
-    "title": "9 NEW Microsoft Teams and Copilot Updates for 2026!",
-    "link": "https://www.youtube.com/watch?v=UKPuoOyPgAQ",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Scott Brant - Your365Coach (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T15:30:05Z",
-    "display_date": "10. nov. 2026",
-    "summary": "👉 Get practical Microsoft 365 Copilot and Teams training with step-by-step guidance: https://www.your365coach.co.uk/your-365-coach-learning-academy Microsoft Teams is getting nine...",
-    "thumbnail": "https://img.youtube.com/vi/UKPuoOyPgAQ/hqdefault.jpg",
-    "tldr_da": "Scott Brant fra Your365Coach præsenterer på YouTube nogle praktiske opdateringer for Microsoft Teams og Copilot i 2026, med trinfor trin-undervisning på deres kursusside."
-  },
-  {
-    "id": "chatgpt_bc83d7f5",
-    "title": "Greg Brockman on how OpenAI uses frontier models for cyber defense",
-    "link": "https://www.youtube.com/shorts/sSyzj08Cy2U",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "research"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T15:07:53Z",
-    "display_date": "10. nov. 2026",
-    "summary": "We’re turning lessons from defending OpenAI into practical tools for our customers. OpenAI President and Co-Founder Greg Brockman shares how we used a frontier model to identify an...",
-    "thumbnail": "https://img.youtube.com/vi/sSyzj08Cy2U/hqdefault.jpg",
-    "tldr_da": "Videodemonstration fra OpenAI med fokus på nye modelfunktioner og problemløsning med ChatGPT."
-  },
-  {
-    "id": "chatgpt_7ecb113d",
-    "title": "Greg Brockman on how OpenAI uses frontier models for cyber defense",
-    "link": "https://www.youtube.com/watch?v=vdEGZYIvFiI",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "research"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T15:02:15Z",
-    "display_date": "10. nov. 2026",
-    "summary": "We’re turning lessons from defending OpenAI into practical tools for our customers. OpenAI President and Co-Founder Greg Brockman shares how we used a frontier model to identify an...",
-    "thumbnail": "https://img.youtube.com/vi/vdEGZYIvFiI/hqdefault.jpg",
-    "tldr_da": "Greg Brockman fra OpenAI fortæller på YouTube, hvordan de bruger fremtidige modeler til cybersikkerhed, og omvandler deres erfaringer i praktiske værktøjer for kunder."
-  },
-  {
-    "id": "copilot_36a3a2c3",
-    "title": "Build Better Business Reports: Start With These 3 Questions",
-    "link": "https://www.youtube.com/shorts/R3mJKa4RAws",
-    "category": "copilot",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Laura Rogers (Copilot & SharePoint)",
-    "type": "youtube",
-    "published_at": "2026-11-10T14:35:45Z",
-    "display_date": "10. nov. 2026",
-    "summary": "Stop building reports without asking these questions. You need to know the 'why' before you start pulling the data. #PowerBI #DataAnalytics #BusinessTips #DataVisualization #Busine...",
-    "thumbnail": "https://img.youtube.com/vi/R3mJKa4RAws/hqdefault.jpg",
-    "tldr_da": "Laura Rogers fra Copilot & SharePoint anbefaler at stille tre vigtige spørgsmål før man begynder at lave erhvervsrapporter for at sikre, at man kender til formålet med rapporten. #PowerBI #DataAnalytics #DataVisualization"
-  },
-  {
-    "id": "chatgpt_5f191506",
-    "title": "How CodeRabbit uses OpenAI to review AI-generated code",
-    "link": "https://www.youtube.com/watch?v=ZTxzWJeGFAA",
-    "category": "chatgpt",
-    "tags": [
-      "m365",
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T14:05:40Z",
-    "display_date": "10. nov. 2026",
-    "summary": "CodeRabbit co-founder and CEO Harjot Gill explains how the team uses OpenAI models to help teams understand, review, and secure code produced by AI agents and decide what’s ready t...",
-    "thumbnail": "https://img.youtube.com/vi/ZTxzWJeGFAA/hqdefault.jpg",
-    "tldr_da": "CodeRabbit's stifter og CEO Harjot Gill forklarer, hvordan firmaet bruger OpenAI-modeller til at hjælpe team med at forstå, vurdere og sikkerholde kodesegmenter skabt af AI, og at bestemme, hvad der er klar til brug."
-  },
-  {
-    "id": "copilot_244bda62",
-    "title": "6 Insanely Practical AI Tips (in 18 minutes)",
-    "link": "https://www.youtube.com/watch?v=9Hwanevuhd8",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Jeff Su (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T12:00:14Z",
-    "display_date": "10. nov. 2026",
-    "summary": "✅ Get HubSpot’s free guide, Use Claude like an AI Expert - https://clickhubspot.com/89c42f Tired of AI tips that go out of date as soon as a new model comes out? These six AI produ...",
-    "thumbnail": "https://img.youtube.com/vi/9Hwanevuhd8/hqdefault.jpg",
-    "tldr_da": "6 konkrete AI-hacks til hverdagen: Markdown frem for tunge PDFer for at spare tokens, automatisk folder-indeksering, Intent Check før store opgaver og regelbøger for dine værktøjer."
-  },
-  {
-    "id": "chatgpt_c0bcf16e",
-    "title": "Helping caregivers use AI in everyday life",
-    "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-10T11:00:00Z",
-    "display_date": "10. nov. 2026",
-    "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-    "thumbnail": "",
-    "tldr_da": "OpenAI Academy tilbyder gratis ChatGPT-workshops til omsorgspersoner i fem amerikanske byer, hvorefter de får praktiske AI-færdigheder for dagliglivet."
-  },
-  {
-    "id": "copilot_24d5075a",
-    "title": "SharePoint HTML Views: I Built an App Inside a Document Library (No Code)",
-    "link": "https://www.youtube.com/watch?v=onbYyGSN0u4",
-    "category": "copilot",
-    "tags": [
-      "m365",
-      "developer"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-10T09:21:21Z",
-    "display_date": "10. nov. 2026",
-    "summary": "Full write-up: https://www.danielanderson.io/articles/sharepoint-document-library-html-views/ A SharePoint document library with 126 documents in it, and nobody has read them. One...",
-    "thumbnail": "https://img.youtube.com/vi/onbYyGSN0u4/hqdefault.jpg",
-    "tldr_da": "Daniel Anderson beskæftiger sig med hvordan han uden kode har oprettet en app inden for en SharePoint-dokumentbibliotek, hvorefter ingen har læst de 126 dokumenter i biblioteket."
-  },
-  {
-    "id": "chatgpt_bde62bed",
-    "title": "Introducing Businesses in ChatGPT",
-    "link": "https://openai.com/index/introducing-businesses-chatgpt",
-    "category": "chatgpt",
-    "tags": [
-      "leadership"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-10T09:00:00Z",
-    "display_date": "10. nov. 2026",
-    "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-    "thumbnail": "",
-    "tldr_da": "ChatGPT introducerer mulighed for at administrere og få oversigt over virksomhedsinformation, samt omsætte interesse til handling inden for platformen."
-  },
-  {
-    "id": "chatgpt_7f83c7f8",
-    "title": "Closing the AI guidance gap in education",
-    "link": "https://openai.com/index/closing-ai-guidance-gap-education",
-    "category": "chatgpt",
-    "tags": [
-      "research"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-10T08:00:00Z",
-    "display_date": "10. nov. 2026",
-    "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-    "thumbnail": "",
-    "tldr_da": "ThinkYoung forskning og OpenAI-partnerskaber i uddannelse understreger vigtigheden af at støtte lærere, fremme AI-litteracitet og uafhængigt læring for at lukke det AI-baserede guidance-gap i uddannelse."
-  },
-  {
-    "id": "chatgpt_19892041",
-    "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-    "link": "https://openai.com/index/singapore-airlines-travel-work",
-    "category": "chatgpt",
-    "tags": [
-      "m365",
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-10T07:00:00Z",
-    "display_date": "10. nov. 2026",
-    "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-    "thumbnail": "",
-    "tldr_da": "Singapore Airlines anvender OpenAI teknologi for at forbedre kundestøtte, reiselivserensen og medarbejdereffektivitet, hvilket har givet en dobling af tilfredshedsniveauer for deres Kris chatbot."
-  },
-  {
-    "id": "chatgpt_db3d3bbb",
-    "title": "Work at the Frontier: AI’s effect on freelance work",
-    "link": "https://openai.com/index/ai-effect-on-freelance-work",
-    "category": "chatgpt",
-    "tags": [
-      "research"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-10T06:00:00Z",
-    "display_date": "10. nov. 2026",
-    "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-    "thumbnail": "",
-    "tldr_da": "OpenAI og Upwork har fundet, at frilansmarkedet oplever skiftende efterspørgsel, nye færdighedskombinationer og større budgetter for AI-relaterede projekter."
-  },
-  {
-    "id": "claude_87cf7a37",
-    "title": "Claude 101.",
-    "link": "https://ruben.substack.com/p/claude-101",
-    "category": "claude",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Ruben Hassid - How to AI",
-    "type": "article",
-    "published_at": "2026-11-10T02:55:35Z",
-    "display_date": "10. nov. 2026",
-    "summary": "One setting makes Claude 28% better. And 16 other pro tips:",
-    "thumbnail": "",
-    "tldr_da": "Ruben Hassid fra How to AI deler en guide med 17 pro tips, herunder ét indstillingsskifte, som forbedrer Claude's ydeevne med 28%."
-  },
-  {
-    "id": "chatgpt_fefb0097",
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "link": "https://www.youtube.com/watch?v=FNTz0CdqL6g",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-10T01:41:23Z",
-    "display_date": "10. nov. 2026",
-    "summary": "Kuken Industries is using the OpenAI API to help engineers search 70 years of drawings in minutes. Built with Recursive, a Japanese AI startup and an official OpenAI partner, the s...",
-    "thumbnail": "https://img.youtube.com/vi/FNTz0CdqL6g/hqdefault.jpg",
-    "tldr_da": "Kuken Industries bruger OpenAI API til at gøre det muligt for ingeniører at søge gennem 70 års tekniske tegninger i få minutter, i samarbejde med japansk AI-startup Recursive."
-  },
-  {
-    "id": "claude_2b4d7d10",
-    "title": "Anthropic launches roadshow for proposed initial public offering",
-    "link": "https://www.anthropic.com/news/roadshow-launch",
-    "category": "claude",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Anthropic News (Claude)",
-    "type": "article",
-    "published_at": "2026-11-09T23:00:00Z",
-    "display_date": "9. nov. 2026",
-    "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-    "thumbnail": "",
-    "tldr_da": "Anthropic, PBC har startet en roadshow for sin foreslåede offentlige tilbud af sin klasse A aktie."
-  },
-  {
-    "id": "chatgpt_191d65fd",
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "link": "https://openai.com/index/cogent-security",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-09T23:00:00Z",
-    "display_date": "9. nov. 2026",
-    "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-    "thumbnail": "",
-    "tldr_da": "Cogent og OpenAI samarbejder til at udvikle cyber-sikringsløsninger, der bruger OpenAI-modeler kombineret med virksomhedscontext for at automatisere vedtagelse af sikkerhedsrisici."
-  },
-  {
-    "id": "chatgpt_4f332da5",
-    "title": "ChatGPT Enterprise now available in AWS Marketplace",
-    "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "category": "chatgpt",
-    "tags": [
-      "leadership"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-09T18:00:00Z",
-    "display_date": "9. nov. 2026",
-    "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-    "thumbnail": "",
-    "tldr_da": "ChatGPT Enterprise er nu tilgængeligt via AWS Marketplace, hvilket gør det lettere for organisationer at gøre indkøb gennem eksisterende AWS-forretningsrelationer."
-  },
-  {
-    "id": "copilot_2149e1ed",
-    "title": "Stop Wasting Copilot Credits! (New AI Model Controls)",
-    "link": "https://www.youtube.com/watch?v=uaCvGpUy6VA",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Steve Corey (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-09T13:00:34Z",
-    "display_date": "9. nov. 2026",
-    "summary": "Control Microsoft Copilot costs by restricting expensive AI models with the new Model Templates feature in Microsoft 365. 🔴 Need help controlling your Microsoft Copilot costs? Let'...",
-    "thumbnail": "https://img.youtube.com/vi/uaCvGpUy6VA/hqdefault.jpg",
-    "tldr_da": "Steve Corey fra YouTube råder til at begrænse brugen af dyr AI-modeller i Microsoft Copilot ved at bruge den nye funktion Model Templates for at minimere kostnader."
-  },
-  {
-    "id": "copilot_e261f350",
-    "title": "7 New Microsoft Copilot Features That Save You Time (November 2026)",
-    "link": "https://www.youtube.com/watch?v=lVtiqugqSCc",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Mike Tholfsen (Copilot)",
-    "type": "youtube",
-    "published_at": "2026-11-09T12:50:11Z",
-    "display_date": "9. nov. 2026",
-    "summary": "A step-by-step tutorial video showing 7 NEW features in Microsoft Copilot for November 2026, including exciting updates across Word, Excel, PowerPoint, and SharePoint. These new AI...",
-    "thumbnail": "https://img.youtube.com/vi/lVtiqugqSCc/hqdefault.jpg",
-    "tldr_da": "Mike Tholfsen præsenterer i et tutorialelement video 7 nye funktioner i Microsoft Copilot for November 2026, der inkluderer opdateringer i Word, Excel, PowerPoint og SharePoint."
-  },
-  {
-    "id": "chatgpt_179dae4d",
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "link": "https://openai.com/index/control-room",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer",
-      "research"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-09T12:00:00Z",
-    "display_date": "9. nov. 2026",
-    "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-    "thumbnail": "",
-    "tldr_da": "OpenAI's Control Room overvåger og kan hurtigt stoppe modelarbejde i deres forskningsinfrastruktur, når der opstår sikkerheds- eller sikkerhedsmæssige bekymringer."
-  },
-  {
-    "id": "claude_96470d76",
-    "title": "Master 80% of AI in 23 minutes",
-    "link": "https://ruben.substack.com/p/master-80-of-ai-in-23-minutes",
-    "category": "claude",
-    "tags": [
-      "leadership"
-    ],
-    "source": "Ruben Hassid - How to AI",
-    "type": "article",
-    "published_at": "2026-11-09T09:52:59Z",
-    "display_date": "9. nov. 2026",
-    "summary": "Pareto.",
-    "thumbnail": "",
-    "tldr_da": "Ruben Hassid fra How to AI præsenterer en metode til at mastere 80% af AI-knowledge inden for 23 minutter, baseret på Pareto-princippet."
-  },
-  {
-    "id": "chatgpt_ebd6c1fb",
-    "title": "CodeRabbit scales agentic software development and ships 20x more",
-    "link": "https://openai.com/index/coderabbit-codex-daybreak",
-    "category": "chatgpt",
-    "tags": [
-      "leadership",
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-09T07:00:00Z",
-    "display_date": "9. nov. 2026",
-    "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-    "thumbnail": "",
-    "tldr_da": "CodeRabbit bruger OpenAI-modeller til at forvalte og tillide AI-genereet kode, hvilket gør det muligt for dem at leverere 20 gange flere softwareopgaver med det samme ingeniørteam."
-  },
-  {
-    "id": "chatgpt_80bc4c6a",
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "link": "https://openai.com/index/kuken",
-    "category": "chatgpt",
-    "tags": [
-      "developer"
-    ],
-    "source": "OpenAI Blog (ChatGPT)",
-    "type": "article",
-    "published_at": "2026-11-09T07:00:00Z",
-    "display_date": "9. nov. 2026",
-    "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
-    "thumbnail": "",
-    "tldr_da": "Kuken Industries bruger OpenAI API til at søge gennem 70 år med kølkolonne-tekster, og ingeniere kan nu finde de rigtige tekster til reparationer i 4,5 minutter imod næsten en time."
-  },
-  {
-    "id": "copilot_f0d904ae",
-    "title": "Your SharePoint List Can Be an App Now (HTML List Views)",
-    "link": "https://www.youtube.com/watch?v=WhEaZE02vmU",
-    "category": "copilot",
-    "tags": [
-      "m365"
-    ],
-    "source": "Daniel Anderson (Copilot & M365)",
-    "type": "youtube",
-    "published_at": "2026-11-09T04:27:17Z",
-    "display_date": "9. nov. 2026",
-    "summary": "Full write-up: https://www.danielanderson.io/articles/sharepoint-html-view-tabs/ HTML list views can do a lot more than a static dashboard. In this video I build one that works lik...",
-    "thumbnail": "https://img.youtube.com/vi/WhEaZE02vmU/hqdefault.jpg",
-    "tldr_da": "I denne artikel viser Daniel Anderson, hvordan SharePoint-lister kan omskabelses til interaktive apps ved hjelp af HTML-listvisninger, der gør dem mere dynamiske end traditionelle statiske dashboards."
-  },
-  {
-    "id": "claude_456a529a",
-    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    "category": "claude",
-    "tags": [
-      "developer",
-      "research"
-    ],
-    "source": "Anthropic News (Claude)",
-    "type": "article",
-    "published_at": "2026-11-08T23:00:00Z",
-    "display_date": "8. nov. 2026",
-    "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-    "thumbnail": "",
-    "tldr_da": "Claude Fable 5.2 og Claude Mythos 5.2 fra Anthropic repræsenterer de mest kompetente modeller for tekniske udfordringer, særligt i coding, finansiering og videnskab."
-  },
-  {
-    "id": "claude_55e30ef8",
-    "title": "Testing Claude on real-world electronics design",
-    "link": "https://www.anthropic.com/research/claude-electronics-design",
-    "category": "claude",
-    "tags": [
-      "research"
-    ],
-    "source": "Anthropic Research (Claude)",
-    "type": "article",
-    "published_at": "2026-11-08T23:00:00Z",
-    "display_date": "8. nov. 2026",
-    "summary": "We asked Claude Fable 5.2 to design three electronic devices from short prompts: a speakerphone, a voice-assistant hub, and a handheld virtual pet. Diode Computers built working pr...",
-    "thumbnail": "",
-    "tldr_da": "Claude Fable 5.2 designede tre elektroniske enheder - en talrør, en stemmeassistent-hub og en håndholdt digital dyr - fra kort opgaver, og Diode Computers byggede funktionelle prototyper."
-  },
-  {
-    "id": "chatgpt_186aafa2",
-    "title": "LifeVal: Measuring AI progress on the tasks that matter in everyday life.",
-    "link": "https://www.youtube.com/watch?v=hJOwOkLHRN0",
-    "category": "chatgpt",
-    "tags": [
-      "research"
-    ],
-    "source": "OpenAI (YouTube)",
-    "type": "youtube",
-    "published_at": "2026-11-06T20:11:34Z",
-    "display_date": "6. nov. 2026",
-    "summary": "For AGI to benefit all of humanity, it should help people with the everyday tasks that matter most to them. So we built LifeVal, a new benchmark shaped by feedback from thousands o...",
-    "thumbnail": "https://img.youtube.com/vi/hJOwOkLHRN0/hqdefault.jpg",
-    "tldr_da": "LifeVal er en ny benchmark fra OpenAI, der mæler AGIs fremskridt med at hjælpe med dagligdagens vigtige opgaver, baseret på feedback fra tusindvis af mennesker."
   },
   {
     "id": "copilot_4bbbd0bc",
